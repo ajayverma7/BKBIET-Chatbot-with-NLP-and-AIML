@@ -1,0 +1,38 @@
+{
+  "btech_fees": {
+    "sfs_leep_branches": {
+      "name": "SFS/LEEP (CSE, IT, AI, DS, ECE, VLSI, EE)",
+      "first_sem": 40000.0,
+      "second_third_sem": 43360.0,
+      "fourth_fifth_sem": 43300.0,
+      "sixth_seventh_sem": 44900.0,
+      "eighth_sem_leep": 44900.0
+    },
+    "tfws_branches": {
+      "name": "TFWS (CSE, IT, AI, DS, ECE, VLSI, EE)",
+      "first_sem": 11000.0,
+      "second_third_sem": 9800.0,
+      "fourth_fifth_sem": 9800.0,
+      "sixth_seventh_sem": 16900.0,
+      "eighth_sem": 11400.0
+    }
+  },
+  "mtech_fees": {
+    "cse_vlsi": {
+      "name": "M.Tech CSE, VLSI",
+      "second_third_sem": 44800
+    }
+  },
+  "hostel_fees": {
+    "single_sharing": 38000.0,
+    "double_sharing": 36000.0,
+    "triple_sharing": 0.0,
+    "description": "Hostel fees per student based on room sharing"
+  },
+  "fee_categories": {
+    "sfs": "Self Finance Scheme",
+    "leep": "Lateral Entry Engineering Program",
+    "tfws": "Tuition Fee Waiver Scheme"
+  },
+  "last_updated": "2025-11-28"
+}

@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BKBIET Chatbot - Project Information</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.95em;
+            transition: all 0.3s;
+        }
+
+        .back-link:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .logo-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .college-logo {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .header-content h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header-content p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            margin-bottom: 5px;
+        }
+
+        .motto {
+            font-size: 1.1em;
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 40px 30px;
+        }
+
+        /* Section Titles */
+        h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: inline-block;
+        }
+
+        /* Project Overview */
+        .project-overview {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border-left: 5px solid #667eea;
+        }
+
+        .project-overview h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .project-overview p {
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+
+        .project-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .highlight {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .highlight-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .highlight h4 {
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+
+        .highlight p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        /* Tech Stack */
+        .tech-stack {
+            margin-bottom: 40px;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .tech-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .tech-category {
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            border-bottom: 2px solid rgba(255,255,255,0.5);
+            padding-bottom: 8px;
+        }
+
+        .tech-list {
+            list-style: none;
+            font-size: 0.95em;
+            line-height: 1.8;
+        }
+
+        .tech-list li:before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        /* Team Section */
+        .team-section {
+            margin-bottom: 40px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 25px;
+        }
+
+        .team-member {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .member-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .member-info {
+            padding: 20px;
+        }
+
+        .member-name {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+
+        .member-role {
+            font-size: 1.1em;
+            color: #764ba2;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .member-desc {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        /* Submission Info */
+        .submission-info {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .submission-info h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+
+        .submission-info p {
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+
+        .professor-name {
+            font-weight: 700;
+            font-size: 1.2em;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 25px 30px;
+            font-size: 0.95em;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .footer-credit {
+            color: #ecf0f1;
+            margin-top: 10px;
+        }
+
+        .heart {
+            color: #e74c3c;
+        }
+
+        .footer-link {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 1.8em;
+            }
+
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .logo-section {
+                flex-direction: column;
+            }
+
+            .header {
+                padding: 30px 20px;
+            }
+
+            .content {
+                padding: 25px 20px;
+            }
+
+            h2 {
+                font-size: 1.4em;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .team-member, .tech-card, .highlight {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .team-member:nth-child(1) { animation-delay: 0.1s; }
+        .team-member:nth-child(2) { animation-delay: 0.2s; }
+        .team-member:nth-child(3) { animation-delay: 0.3s; }
+        .team-member:nth-child(4) { animation-delay: 0.4s; }
+        .team-member:nth-child(5) { animation-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <a href="/" class="back-link">← Back to Chatbot</a>
+            
+            <div class="logo-section">
+                <div class="college-logo">🎓</div>
+                <div class="header-content">
+                    <h1>BKBIET Chatbot</h1>
+                    <p>AI-Powered Student Assistant</p>
+                    <p class="motto">Empowering Students Through Intelligent Conversation</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Project Overview -->
+            <section class="project-overview">
+                <h3>📋 About This Project</h3>
+                <p>
+                    The BKBIET Chatbot is an advanced Natural Language Processing (NLP) project designed to assist 
+                    students with comprehensive college information. Built with state-of-the-art AI technologies, 
+                    it serves as an intelligent virtual assistant available 24/7 to answer student queries about 
+                    admissions, fees, courses, placements, facilities, and more.
+                </p>
+                <p>
+                    This project combines traditional machine learning with cutting-edge transformer models and 
+                    generative AI to provide accurate, contextual, and helpful responses to student inquiries.
+                </p>
+            </section>
+
+            <!-- Project Highlights -->
+            <div class="project-highlights">
+                <div class="highlight">
+                    <div class="highlight-icon">🤖</div>
+                    <h4>AI-Powered</h4>
+                    <p>Advanced NLP with pretrained transformer models for intelligent responses</p>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-icon">⚡</div>
+                    <h4>Fast & Reliable</h4>
+                    <p>Real-time responses with intelligent caching and rate limiting</p>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-icon">💬</div>
+                    <h4>Context Aware</h4>
+                    <p>Understands conversation context for natural multi-turn dialogue</p>
+                </div>
+                <div class="highlight">
+                    <div class="highlight-icon">🎯</div>
+                    <h4>Specialized Knowledge</h4>
+                    <p>BKBIET-specific information with domain-expert responses</p>
+                </div>
+            </div>
+
+            <!-- Tech Stack -->
+            <section class="tech-stack">
+                <h2>💻 Technology Stack</h2>
+
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-category">Backend Framework</div>
+                        <ul class="tech-list">
+                            <li>Flask 2.3+</li>
+                            <li>Python 3.8+</li>
+                            <li>REST API</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-category">Deep Learning</div>
+                        <ul class="tech-list">
+                            <li>TensorFlow 2.15+</li>
+                            <li>Keras</li>
+                            <li>Neural Networks</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-category">NLP & AI</div>
+                        <ul class="tech-list">
+                            <li>Hugging Face Transformers</li>
+                            <li>NLTK</li>
+                            <li>FuzzyWuzzy Matching</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-category">Machine Learning</div>
+                        <ul class="tech-list">
+                            <li>Scikit-learn</li>
+                            <li>TF-IDF Vectorization</li>
+                            <li>Intent Classification</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-category">Frontend</div>
+                        <ul class="tech-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript (Vanilla)</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card">
+                        <div class="tech-category">Preprocessing</div>
+                        <ul class="tech-list">
+                            <li>FuzzyWuzzy</li>
+                            <li>Spell Correction</li>
+                            <li>Text Lemmatization</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section class="team-section">
+                <h2>👥 Our Team</h2>
+
+                <div class="team-grid">
+                    
+
+                    <div class="team-member">
+                        <div class="member-header">🧠⚙️</div>
+                        <div class="member-info">
+                            <div class="member-name">Ajay Verma</div>
+                            <div class="member-role">Project Lead</div>
+                            <div class="member-role">NLP & Backend Engineer</div>
+                            <div class="member-desc">
+                               Develops and optimizes NLP pipelines using transformer models and intent classification. Leads project strategy, architecture, and coordination. Manages APIs, databases, servers, and system integration for production deployment.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-header">🎨</div>
+                        <div class="member-info">
+                            <div class="member-name">Shubham</div>
+                            <div class="member-role">UI/UX Designer</div>
+                            <div class="member-desc">
+                                Creates intuitive user interfaces and ensures excellent user experience. 
+                                Designs visual elements and interaction flows.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-header">💻</div>
+                        <div class="member-info">
+                            <div class="member-name">Ajay Kumavat</div>
+                            <div class="member-role">Frontend Developer</div>
+                            <div class="member-desc">
+                                Develops responsive frontend interfaces using modern web technologies. 
+                                Implements dynamic features and optimizes performance.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-header">📊</div>
+                        <div class="member-info">
+                            <div class="member-name">Aman Choudhary</div>
+                            <div class="member-role">Research & Analysis</div>
+                            <div class="member-desc">
+                                Conducts research on latest NLP techniques and methodologies. 
+                                Analyzes performance metrics and recommends improvements.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Submission Info -->
+            <section class="submission-info">
+                <h3>📝 Project Submission</h3>
+                <p>Submitted by: <strong>Team BKBIET Chatbot</strong></p>
+                <p>Submitted to: <span class="professor-name">Dr. Sanjeev Sultania</span></p>
+                <p style="margin-top: 15px; opacity: 0.9; font-size: 0.95em;">
+                    This project represents the culmination of our team's dedication to leveraging 
+                    artificial intelligence for enhancing student services at BKBIET.
+                </p>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 BKBIET Chatbot - All Rights Reserved</p>
+            <p class="footer-credit">
+                DEVELOPED WITH <span class="heart">❤️</span> BY 
+                <a href="/" class="footer-link">AJAY VERMA</a>
+            </p>
+            <p style="margin-top: 10px; opacity: 0.8; font-size: 0.9em;">
+                An AI-powered student assistance project leveraging cutting-edge NLP technology
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

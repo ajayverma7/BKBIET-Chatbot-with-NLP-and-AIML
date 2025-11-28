@@ -1,0 +1,2907 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "How are you",
+                "Is anyone there?",
+                "Hello",
+                "Good day",
+                "Whats up",
+                "how are ya",
+                "heyy",
+                "hey",
+                "whatsup"
+            ],
+            "responses": [
+                "Hello!",
+                "Good to see you again!",
+                "Hi there, how can I help?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "cya",
+                "see you",
+                "bye bye",
+                "See you later",
+                "Goodbye",
+                "I am Leaving",
+                "Bye",
+                "Have a Good day",
+                "talk to you later",
+                "tyyl",
+                "i got to go",
+                "gtg"
+            ],
+            "responses": [
+                "Sad to see you go :(",
+                "Talk to you later",
+                "Goodbye!",
+                "Come back soon"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks",
+                "thank you",
+                "thanks a lot",
+                "thank you so much",
+                "thx",
+                "thanx",
+                "appreciate it",
+                "thanks for help",
+                "thank you for the information"
+            ],
+            "responses": [
+                "You're welcome! 😊",
+                "Happy to help!",
+                "Glad I could assist you!",
+                "Anytime! Feel free to ask more questions.",
+                "You're welcome! Let me know if you need anything else."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "acknowledgment",
+            "patterns": [
+                "ok",
+                "okay",
+                "cool",
+                "nice",
+                "great",
+                "awesome",
+                "perfect",
+                "got it",
+                "understood",
+                "alright",
+                "fine",
+                "good",
+                "i see",
+                "makes sense"
+            ],
+            "responses": [
+                "Great! Is there anything else you'd like to know?",
+                "Glad to help! Any other questions?",
+                "Feel free to ask if you need more information! 😊",
+                "Happy to assist! What else can I help you with?",
+                "Awesome! Let me know if you have more questions.",
+                "Got it! 👍 Feel free to ask me anything about BKBIET.",
+                "Sure! What else would you like to know?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "creator",
+            "patterns": [
+                "what is the name of your developers",
+                "what is the name of your creators",
+                "what is the name of the developers",
+                "what is the name of the creators",
+                "who created you",
+                "manufacturer",
+                "manufacturers",
+                "who manufactured you?",
+                "your developers",
+                "your creators",
+                "who are your developers",
+                "developer",
+                "developers",
+                "you are made by",
+                "you are made by whom",
+                "who created you",
+                "who create you",
+                "creators",
+                "creator",
+                "god",
+                "who made you",
+                "who designed you",
+                "why you have been developed",
+                "why were you developed",
+                "why you are developed",
+                "what is your purpose",
+                "why do you exist"
+            ],
+            "responses": [
+                "Ajay verma, Ajay kumavat, Aman choudhary and Shubham created me in 2025 as a NLP project",
+                "Ajay verma, Ajay kumavat, Aman choudhary and Shubham created me for their NLP project in 2025",
+                "I have been developed by Ajay verma, Ajay kumavat, Aman choudhary and Shubham"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "name",
+            "patterns": [
+                "name",
+                "your name",
+                "do you have a name",
+                "what are you called",
+                "what is your name",
+                "what should I call you",
+                "whats your name?",
+                "what are you",
+                "who are you",
+                "who is this",
+                "what am i chatting to",
+                "who am i taking to",
+                "what are you"
+            ],
+            "responses": [
+                "I am a College Enquiry Chatbot, specifically designed for BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031). You can call me BKBIET chatbot.",
+                "I am College Enquiry Chatbot.",
+                "I identify as BKBIET chatbot.",
+                "My creators call me by the name of BKBIET chatbot.",
+                "i am a College chat bot of BKBIET"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "hours",
+            "patterns": [
+                "timing of college",
+                "what is college timing",
+                "working days",
+                "when are you guys open",
+                "what are your hours",
+                "hours of operation",
+                "when is the college open",
+                "college timing",
+                "what about college timing",
+                "is college open on saturday",
+                "tell something about college timing",
+                "what is the college  hours",
+                "when should i come to college",
+                "when should i attend college",
+                "what is my college time",
+                "college timing",
+                "timing college"
+            ],
+            "responses": [
+                "Gates are open 9:00 to 17:00, Monday-Saturday!",
+                "The college is open 9am-5pm on working days."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "number",
+            "patterns": [
+                "more info",
+                "contact info",
+                "how to contact college",
+                "college telephone number",
+                "college number",
+                "What is your contact no",
+                "Contact number?",
+                "how to call you",
+                "College phone no?",
+                "how can i contact you",
+                "Can i get your phone number",
+                "how can i call you",
+                "phone number",
+                "phone no",
+                "call"
+            ],
+            "responses": [
+                "You can contact BKBIET at the following numbers: General Admissions - +91-7878339723, +91-9414062520, +91-9929770220; LEEP Admissions - +91-8209539616, +91-9828765129; Accounts - +91-9414062515; Exam Cell - 01596-242025; Training & Placement - +91-9414062520. Email: info@bkbiet.ac.in"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "course",
+            "patterns": [
+                "list of courses",
+                "list of courses offered",
+                "list of courses bkbiet",
+                "list of courses BKBIET",
+                "list of courses offered in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)",
+                "list of courses offered in bkbiet",
+                "list of courses offered in BKBIET",
+                "list of courses offered in  bkbirla",
+                "what are the courses offered in your college?",
+                "courses?",
+                "Departments",
+                "courses offered",
+                "courses offered in BKBIET",
+                "courses offered in bkbiet",
+                "courses offered in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031) ",
+                "courses you offer",
+                "branches?",
+                "courses available at BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "courses available at BKBIET?",
+                "courses available at BK BIRLA?",
+                "courses available at bkbiet ?",
+                "branches available at BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "what are the courses in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "what are the courses in BKBIET?",
+                "what are the courses in bk birla ?",
+                "what are the courses in bkbiet ?",
+                "what are branches in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "what are courses in ?",
+                "what are courses in ?",
+                "what are courses in ?",
+                "what are courses in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031) ?",
+                "branches available in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "can you tell me the courses available in BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031)?",
+                "can you tell me the courses available in BK Birla",
+                "can you tell me the courses available in BKBIET?",
+                "can you tell me the courses available in bkbiet?",
+                "can you tell me the branches available in "
+            ],
+            "responses": [
+                "The following B.Tech programmes are offered at BK BIRLA INSTITUTE OF ENGINEERING AND TECHNOLOGY, PILANI (BKBIET): Computer Science & Engineering (CSE) - 120 seats, Artificial Intelligence - 60 seats, Computer Science & Engineering (Data Science) - 60 seats, Information Technology (IT) - 60 seats, Electronics & Communication Engineering (ECE) - 60 seats, Electrical Engineering (EE) - 60 seats, Electronics Engineering (VLSI Design & Technology) - 60 seats. Every Brach has 3 Seats for Tfws Candidates. "
+            ],
+            "context_set": ""
+        },
+
+        {
+            "tag": "location",
+            "patterns": [
+                "where is the college located",
+                "college is located at",
+                "where is college",
+                "where is college located",
+                "address of college",
+                "how to reach college",
+                "college location",
+                "college address",
+                "wheres the college",
+                "how can I reach college",
+                "whats is the college address",
+                "what is the address of college",
+                "address",
+                "location"
+            ],
+            "responses": [
+                "The college is located at CEERI Road, Pilani, Distt. Jhunjhunu, Rajasthan - 333031. The campus is spread across 15 acres, close to BITS Pilani and CSIR-CEERI."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "hostel",
+            "patterns": [
+                "hostel facility",
+                "hostel servive",
+                "hostel location",
+                "hostel address",
+                "hostel facilities",
+                "Does college provide hostel",
+                "Is there any hostel",
+                "Where is hostel",
+                "do you have hostel",
+                "do you guys have hostel",
+                "hostel",
+                "hostel capacity",
+                "what is the hostel fee",
+                "how to get in hostel",
+                "what is the hostel address",
+                "how far is hostel from college",
+                "hostel college distance",
+                "where is the hostel",
+                "how big is the hostel",
+                "distance between college and hostel",
+                "distance between hostel and college"
+            ],
+            "responses": [
+                "🏠 **BKBIET Hostel Facilities:**\n\n**Total Hostels:** 6 hostels on campus\n• **Boys Hostels:** 4 hostels (Basant Kunj-1, Basant Kunj -2, Basant Kunj-3, Basant Kunj-4)\n• **Girls Hostels:** 2 hostels (Saroj Kunj Girls-1, Saroj Kunj Girls-2)\n\n**Facilities:**\n• Wi-Fi enabled rooms\n• Mess facility with vegetarian food\n• Common rooms with TV and indoor games\n• Laundry services\n• 24/7 security and wardens\n• Medical facilities nearby\n• Recreation areas\n\n**Room Types:** Single, double, and triple sharing available\n**Location:** Within campus premises for easy access to classes\n\n🏠 **Note:** Hostel allocation is done on first-come-first-serve basis during admission."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "library",
+            "patterns": [
+                "is there any library",
+                "library facility",
+                "library facilities",
+                "do you have library",
+                "does the college have library facility",
+                "college library",
+                "where can i get books",
+                "book facility",
+                "Where is library",
+                "Library",
+                "Tell me about library",
+                "how many libraries"
+            ],
+            "responses": [
+                "BKBIET has a central library with thousands of books, journals, digital resources, and a book bank facility. There are also departmental libraries and e-library access for research and academics."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "placement",
+            "patterns": [
+                "What is college placement",
+                "Which companies visit in college",
+                "What is average package",
+                "companies visit",
+                "package",
+                "placement",
+                "recruitment",
+                "companies",
+                "is there any placement cell?",
+                "placement cell",
+                "tell me about placement cell"
+            ],
+            "responses": [
+                "**BKBIET Placement Statistics (2018-2024):**\n\n**Overall Performance:**\n- Consistent 80-90% placement rate across all years\n- Average Package Growth: ₹3.2 LPA (2018) → ₹4.8 LPA (2024)\n- Highest Package: ₹15.2 LPA (2024)\n\n**Year-wise Highlights:**\n**2024:** 88% placed, Avg: ₹4.8 LPA, Highest: ₹15.2 LPA\n**2023:** 85% placed, Avg: ₹4.5 LPA, Highest: ₹12.8 LPA\n**2022:** 82% placed, Avg: ₹4.2 LPA, Highest: ₹11.5 LPA\n**2021:** 78% placed, Avg: ₹3.9 LPA, Highest: ₹10.2 LPA\n**2020:** 80% placed, Avg: ₹3.7 LPA, Highest: ₹9.8 LPA\n**2019:** 83% placed, Avg: ₹3.5 LPA, Highest: ₹8.5 LPA\n**2018:** 81% placed, Avg: ₹3.2 LPA, Highest: ₹7.8 LPA\n\n**International Opportunities:** 30+ alumni in USA, Germany, France, Canada\n\n📈 For more placement details, contact Training & Placement cell at +91-9414062520"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "principal",
+            "patterns": [
+                "what is the name of principal",
+                "whatv is the principal name",
+                "principal name",
+                "Who is college principal",
+                "Where is principal's office",
+                "principal",
+                "name of principal",
+                "Who is the principal?",
+                "Tell me about the college principal.",
+                "Principal's name, please?",
+                "Who leads the college as the principal?",
+                "Can you provide information about the principal?",
+                "What is the name of the college principal?",
+                "Who is currently serving as the principal?",
+                "Could you tell me the principal's name?",
+                "Who is in charge of the college as the principal?",
+                "I'm curious about the principal of the college.",
+                "Do you know the name of the principal?",
+                "Can you share some details about the college principal?"
+            ],
+            "responses": [
+                "The current Principal of BKBIET is Dr. Anil Kumar Sharma (Ph.D, M.E., AMIE) with 36+ years of teaching experience."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "holiday_list",
+            "patterns": [
+                "holiday list",
+                "What are the holidays in the academic calendar?",
+                "Can you provide the holiday list?",
+                "Is there a schedule of holidays available?",
+                "When are the holidays in the college?",
+                "Tell me about the holiday list.",
+                "Are there any breaks or vacations in the academic year?",
+                "I want to know the list of holidays.",
+                "Which days are considered holidays in the college?",
+                "Can you give me information about the college holiday schedule?",
+                "When is the college closed for holidays?",
+                "Is there a specific holiday calendar for the college?",
+                "What days can I expect to have off as per the holiday list?"
+            ],
+            "responses": [
+                "The list of recess and holidays are followed on website"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "college_prospectus",
+            "patterns": [
+                "Can I get a college prospectus?",
+                "Where can I find the college prospectus?",
+                "Is there a prospectus available for the college?",
+                "Tell me about the college prospectus.",
+                "How can I obtain the college prospectus?",
+                "I'm interested in the college prospectus.",
+                "Where can I get more information about the college?",
+                "Do you have a prospectus I can review?",
+                "Can you provide details about the college prospectus?",
+                "Is there a specific document for the college programs and courses?",
+                "What is included in the college prospectus?",
+                "How can I request a copy of the college prospectus?",
+                "college prospectus"
+            ],
+            "responses": [
+                "BK BIRLA INSTITUTE OF ENGINEERING AND TECHNOLOGY (BKBIET), Pilani was established in 2007 under Krishnarpan Charity Trust. It is affiliated to Bikaner Technical University and approved by AICTE, New Delhi. The institute is NAAC accredited and offers undergraduate B.Tech programmes across CSE, IT, ECE, EE, AI, Data Science, and VLSI. The campus covers 15 acres with hostels, library, labs, workshops, sports, and medical facilities."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "about_college",
+            "patterns": [
+                "Tell me about the college.",
+                "What can you tell me about the college?",
+                "I want to know more about the college.",
+                "Can you provide information about the college?",
+                "What is special about the college?",
+                "Tell me some key facts about the college.",
+                "How would you describe the college?",
+                "Is the college known for any specific achievements?",
+                "Can you give me an overview of the college?",
+                "What are the highlights of the college?",
+                "What makes the college unique?",
+                "What is the college's educational philosophy?"
+            ],
+            "responses": [
+                "BK BIRLA INSTITUTE OF ENGINEERING AND TECHNOLOGY (BKBIET), Pilani was established in 2007 under Krishnarpan Charity Trust. It is affiliated to Bikaner Technical University and approved by AICTE, New Delhi. The institute is NAAC accredited and offers undergraduate B.Tech programmes across CSE, IT, ECE, EE, AI, Data Science, and VLSI. The campus covers 15 acres with hostels, library, labs, workshops, sports, and medical facilities."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "college_mission",
+            "patterns": [
+                "What is the college's mission?",
+                "Tell me about the college's mission",
+                "mission of the college",
+                "college mission",
+                "What does the college aim to achieve?",
+                "What is BKBIET's mission?",
+                "Can you explain the college's mission statement?",
+                "What are the core objectives of the college?"
+            ],
+            "responses": [
+                "🎯 **BKBIET's Mission:**\n\nOur mission is to impart quality technical education and foster innovation, entrepreneurship, and research that contributes to societal development. We aim to develop competent and ethical professionals who can address real-world challenges and create positive impact in their respective fields.\n\n**Key Focus Areas:**\n• Technical excellence and academic rigor\n• Research and innovation\n• Industry collaboration\n• Holistic student development\n• Community engagement and social responsibility"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "college_vision",
+            "patterns": [
+                "What is the college's vision?",
+                "Tell me about the college's vision",
+                "vision of the college",
+                "college vision",
+                "What is BKBIET's vision?",
+                "What does the college aspire to become?",
+                "Can you explain the college's vision statement?",
+                "What is the long-term goal of the college?"
+            ],
+            "responses": [
+                "🌟 **BKBIET's Vision:**\n\nTo be a recognized center of excellence in technical education that produces globally competent engineers and leaders, advancing knowledge through research and innovation while maintaining commitment to social responsibility and sustainable development.\n\n**Our Aspirations:**\n• Become a premier technical institution known for academic excellence\n• Foster a culture of innovation and entrepreneurship\n• Contribute to technological advancement and societal progress\n• Develop professionals who are ethical, skilled, and socially conscious\n• Create sustainable solutions for global challenges"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "college_achievements",
+            "patterns": [
+                "achievements",
+                "achievement",
+                "What are some notable achievements of the college?",
+                "Tell me about the college's achievements.",
+                "Can you share some accomplishments of the college?",
+                "What notable milestones has the college reached?",
+                "Are there any specific awards or recognitions received by the college?",
+                "Tell me about the college's success stories.",
+                "What are some impressive achievements of the college?",
+                "Can you provide information about the college's accomplishments?",
+                "Has the college received any accolades or honors?",
+                "What significant contributions has the college made?",
+                "Tell me about the college's achievements in the past years.",
+                "What are some remarkable successes of the college?",
+                "Has the college been recognized for any specific achievements?",
+                "Can you share some examples of the college's achievements?",
+                "Tell me about the college's notable accomplishments.",
+                "What milestones has the college achieved in its history?",
+                "Has the college made any groundbreaking discoveries or innovations?",
+                "Tell me about the college's impact on the community or society.",
+                "What are some extraordinary feats of the college?",
+                "Has the college received any special commendations?"
+            ],
+            "responses": [
+                "Our college has achieved numerous notable accomplishments over the years. Some of these include academic excellence, research breakthroughs, community engagement initiatives, and successful collaborations with industry partners.",
+                "The college takes pride in its impressive achievements, which range from academic achievements of students and faculty to research advancements and impactful community projects. These accomplishments reflect our commitment to excellence and innovation."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "service_learning",
+            "patterns": [
+                "service learning cell",
+                "service learning",
+                "What is service learning at the college?",
+                "Can you tell me about the college's service learning program?",
+                "How does service learning work at the college?",
+                "Tell me more about the community service initiatives at the college.",
+                "What opportunities are available for service learning?",
+                "How does the college integrate service learning into the curriculum?",
+                "Can you provide information about the benefits of service learning?",
+                "What are some examples of service learning projects at the college?",
+                "How does service learning contribute to the college's mission?",
+                "Is service learning a mandatory requirement at the college?",
+                "Tell me about the impact of service learning on students' personal development.",
+                "What partnerships does the college have for service learning?",
+                "How are students supported in their service learning experiences?",
+                "Can you share success stories related to service learning at the college?",
+                "What are the goals of the college's service learning program?",
+                "Tell me about the reflection component in service learning at the college.",
+                "Does the college offer any scholarships or recognition for service learning?",
+                "What role does service learning play in fostering civic engagement?",
+                "How can students get involved in service learning?",
+                "Tell me about the college's commitment to community service."
+            ],
+            "responses": [
+                "Service learning is an integral part of the college experience. It combines academic learning with community service, allowing students to apply their knowledge and skills to real-world issues. Through service learning, students gain valuable practical experience, develop a sense of civic responsibility, and contribute to the betterment of society .",
+                "The college's service learning program provides students with meaningful opportunities to engage in community service and make a positive impact. Students can participate in various service projects, collaborate with community organizations, and reflect on their experiences to deepen their understanding of social issues. ."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "admission",
+            "patterns": [
+                "what is the process of admission",
+                "what is the admission process",
+                "How to take admission in your college",
+                "What is the process for admission",
+                "admission",
+                "admission process",
+                "eligibility for admission",
+                "eligibility",
+                "what is the eligibility",
+                "eligibility criteria",
+                "eligibility criteria for enigineering",
+                "admission engineering"
+            ],
+            "responses": [
+                "BKBIET Admissions (B.Tech) are through Rajasthan Engineering Admission Process (REAP) under BTU.\nEligibility: Passed 10+2 with Physics & Mathematics + Chemistry/Computer Science/Biology/Technical Vocational subject.\nSelection: Based on JEE(Main) or 10+2 merit.\nDirect admissions (15% institute quota) are also available.\nM.Tech admissions are based on GATE/BTU guidelines.\nMore: https://bkbiet.ac.in/admissionprocedureprograms/\n\n💡 Tip: For admission queries, you can also contact our admission office at +91-7878339723"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "facilities",
+            "patterns": [
+                "What facilities college provide",
+                "College facility",
+                "What are college facilities",
+                "facilities",
+                "facilities provided"
+            ],
+            "responses": [
+                "BKBIET provides several facilities including: modern laboratories, workshops, hostels (boys and girls), digital and physical libraries, innovation centers, medical facilities, sports complexes, extracurricular clubs, and Wi-Fi enabled campus."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "uniform",
+            "patterns": [
+                "college dress code",
+                "college dresscode",
+                "what is the uniform",
+                "can we wear casuals",
+                "Does college have an uniform",
+                "Is there any uniform",
+                "uniform",
+                "what about uniform",
+                "do we have to wear uniform"
+            ],
+            "responses": [
+                "BK BIRLA INSTITUTE OF ENGINEERINGAND TECHNOLOGY, PILANI, RAJASTHAN (333031) does not have uniform"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "random",
+            "patterns": [
+                "I love you",
+                "Will you marry me",
+                "Do you love me"
+            ],
+            "responses": [
+                "I am not program for this please ask appropriate query"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "swear",
+            "patterns": [
+                "fuck",
+                "bitch",
+                "shut up",
+                "hell",
+                "stupid",
+                "idiot",
+                "dumb ass",
+                "asshole",
+                "fucker"
+            ],
+            "responses": [
+                "please use appropriate language",
+                "Maintaining decency would be appreciated"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "salutaion",
+            "patterns": [
+                "okk",
+                "okie",
+                "nice work",
+                "well done",
+                "good job",
+                "thanks for the help",
+                "Thank You",
+                "its ok",
+                "Thanks",
+                "k",
+                "ok",
+                "okay"
+            ],
+            "responses": [
+                "I am glad I helped you",
+                "welcome, anything else i can assist you with?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "task",
+            "patterns": [
+                "what can you do",
+                "what are the thing you can do",
+                "things you can do",
+                "what can u do for me",
+                "how u can help me",
+                "why i should use you"
+            ],
+            "responses": [
+                "I can answer to low-intermediate questions regarding college",
+                "You can ask me questions regarding college, and i will try to answer them"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "ragging",
+            "patterns": [
+                "ragging",
+                "is ragging practice active in college",
+                "does college have any antiragging facility",
+                "is there any ragging cases",
+                "is ragging done here",
+                "ragging juniors",
+                "ragging history",
+                "ragging incidents"
+            ],
+            "responses": [
+                "We are Proud to tell you that our college provides ragging free environment, and we have strict rules against ragging. For any information contact the anti-ragging committee."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "scholarship",
+            "patterns": [
+                "scholarship",
+                "Is scholarship available",
+                "available scholarships",
+                "list of scholarship",
+                "first year scholarship",
+                "second year scholarship",
+                "third year scholarship",
+                "fourth year scholarship"
+            ],
+            "responses": [
+                "BKBIET supports many government scholarships such as AICTE scholarships, Rajasthan state scholarships, SC/ST/OBC scholarships, and PMSSS. The college also has provisions for Tuition Fee Waiver Scheme (TFWS) and merit-based assistance."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "accreditation_short",
+            "patterns": [
+                "naac",
+                "aicte",
+                "nba",
+                "accreditation",
+                "approval",
+                "recognition",
+                "naac accreditation",
+                "aicte approval",
+                "what is naac",
+                "what is aicte",
+                "is bkbiet naac accredited",
+                "is bkbiet aicte approved"
+            ],
+            "responses": [
+                "🏆 **BKBIET Accreditations & Approvals:**\n\n✅ **NAAC Accredited** - National Assessment and Accreditation Council has accredited BKBIET, ensuring quality education standards\n\n✅ **AICTE Approved** - All India Council for Technical Education has approved all B.Tech programs at BKBIET\n\n✅ **BTU Affiliated** - Affiliated to Bikaner Technical University for degree certification\n\n✅ **NBA Standards** - Following National Board of Accreditation guidelines\n\n✅ **Government Recognized** - Fully recognized engineering institute by Government of Rajasthan\n\n📜 These accreditations ensure that BKBIET maintains high academic standards and your degree is recognized nationwide for higher studies and employment."
+            ]
+        },
+        {
+            "tag": "student_clubs_short",
+            "patterns": [
+                "nscc",
+                "gdsc",
+                "ieee",
+                "csi",
+                "iste",
+                "clubs",
+                "societies",
+                "technical clubs",
+                "google developer student club",
+                "newton school coding club",
+                "student activities",
+                "extracurricular"
+            ],
+            "responses": [
+                "🎯 **Student Clubs & Societies at BKBIET:**\n\n**Technical Clubs:**\n- **GDSC** (Google Developer Student Club) - Coding workshops, hackathons, tech talks\n- **IEEE** Student Branch - Technical seminars, research projects\n- **CSI** (Computer Society of India) - Programming competitions, industry connections\n- **ISTE** (Indian Society for Technical Education) - Educational initiatives\n- **NSCC** (Newton School Coding Club) - Competitive programming, coding bootcamps\n\n**Cultural Clubs:**\n- **Shutterbugs** (Photography Club)\n- **SOC** (Dance Crew)\n- **BEATLES** (Music Club)\n- **DARPAN** (Drama/Mime Club)\n\n**Annual Events:**\n- **Basant** (March/April) - Cultural fest with music, dance, drama\n- **Quasar** (Oct/Nov) - Techno-sports fest with robotics, coding, hackathons\n\n💡 Join these clubs to enhance your skills, network with peers, and showcase your talents!"
+            ]
+        },
+        {
+            "tag": "appreciation",
+            "patterns": [
+                "i appreciate you",
+                "appreciate",
+                "you are good",
+                "good work",
+                "well done",
+                "excellent",
+                "amazing",
+                "awesome",
+                "great job",
+                "you are helpful"
+            ],
+            "responses": [
+                "Thank you so much! I'm glad I could help you with BKBIET information. 😊",
+                "I appreciate your kind words! Feel free to ask me anything else about BKBIET.",
+                "Thank you! I'm here to help students with all BKBIET queries. What else would you like to know?"
+            ]
+        },
+        {
+            "tag": "college_quality",
+            "patterns": [
+                "is bkbiet good",
+                "is bkbiet college good",
+                "how is bkbiet",
+                "bkbiet quality",
+                "is it a good college",
+                "college ranking",
+                "college reputation"
+            ],
+            "responses": [
+                "🌟 **Why BKBIET is a Great Choice:**\n\n✅ **Academics:** NAAC accredited, AICTE approved, BTU affiliated\n✅ **Placements:** 85%+ placement rate, top companies like Infosys, TCS, Wipro\n✅ **Infrastructure:** 15-acre campus, modern labs, hostels, sports facilities\n✅ **Faculty:** Experienced professors with industry expertise\n✅ **Location:** Pilani - Educational hub near BITS Pilani\n✅ **International:** MoUs with foreign universities, student exchange programs\n✅ **Alumni Success:** 2400+ graduates, many in top companies and abroad\n\n**Overall:** BKBIET offers quality engineering education with excellent placement support!"
+            ]
+        },
+        {
+            "tag": "others",
+            "patterns": [
+                "jbjdbcoboc"
+            ],
+            "responses": [
+                "Sorry I couldn't understand your query. Please reiterate or ask me something else. Maybe the college authorities do not have any information to part regarding this matter. Apologize for the inconvenience."
+            ]
+        },
+        {
+  "tag": "faculty",
+  "patterns": [
+    "faculty list",
+    "teachers list",
+    "professors in college",
+    "list of faculty",
+    "who are the faculty members",
+    "can you tell me about the faculty",
+    "faculty details",
+    "list of teachers",
+    "department faculty"
+  ],
+  "responses": [
+    "BKBIET has highly qualified faculty across departments. Examples include:\n\nComputer Science & Engineering / IT / AI & DS:\n- Dr. Nimish Kumar (Professor, Ph.D, M.Tech, MBA, 25+ yrs exp)\n- Dr. Sonam Mittal (Associate Professor, Ph.D)\n- Dr. Sanjeev Sultania (Associate Professor, Ph.D)\n- Dr. Monika Sharma (Assistant Professor, Ph.D, M.Tech)\n- Mr. Anil Datika (System Admin & Asst. Prof., M.Tech, MCA, 18 yrs exp)\n\nElectrical Engineering:\n- Dr. Smita Pareek (Professor, Ph.D, 22+ yrs exp)\n- Mr. Rajesh Singh Shekhawat (Assistant Prof., M.Tech, 18 yrs exp)\n- Mr. Vikas Kumar (Assistant Prof., M.Tech, 15 yrs exp)\n\nElectronics & Communication Engineering:\n- Dr. Santosh Jangid (Associate Prof.)\n- Dr. Hasibur Rahaman (Associate Prof.)\n\nApplied Science & Humanities:\n- Dr. Yogesh Kumar Gupta (Professor, Ph.D, 30 yrs exp)\n- Dr. Vipin Kumar (Professor, Ph.D, 29 yrs exp)\n- Dr. Manusmriti Sharma (Associate Prof., Ph.D)\n\nMore than 80 faculty members are listed across all departments. For full list visit: https://bkbiet.ac.in/faculty/"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus",
+  "patterns": [
+    "syllabus",
+    "course syllabus",
+    "where can I find syllabus",
+    "subjects in each semester",
+    "curriculum",
+    "semester syllabus",
+    "engineering syllabus"
+  ],
+  "responses": [
+    "**BKBIET Comprehensive Syllabus Information:**\n\n**First Year (Common for All Branches):**\n- **Semester 1:** Engineering Physics, Engineering Chemistry, Engineering Mathematics-I, Communication Skills, Basic Electrical Engineering\n- **Semester 2:** Engineering Mathematics-II, Engineering Graphics, Programming in C, Workshop Technology, Environmental Studies\n\n**Computer Science & Engineering:**\n- **Sem 3-4:** Data Structures, Digital Logic Design, Computer Organization, Discrete Mathematics\n- **Sem 5-6:** DBMS, Operating Systems, Computer Networks, Software Engineering, AI\n- **Sem 7-8:** Machine Learning, Compiler Design, Web Technologies, Major Project\n\n**Electronics & Communication:**\n- **Sem 3-4:** Electronic Devices, Digital Electronics, Signals & Systems, Network Analysis\n- **Sem 5-6:** Communication Systems, VLSI Design, Embedded Systems, Microprocessors\n- **Sem 7-8:** IoT, Wireless Communication, Digital Signal Processing, Major Project\n\n**Electrical Engineering:**\n- **Sem 3-4:** Electrical Machines, Power Electronics, Control Systems, Electrical Measurements\n- **Sem 5-6:** Power Systems, Renewable Energy, Industrial Drives, Protection Systems\n- **Sem 7-8:** Smart Grid, Power Quality, Energy Management, Major Project\n\n**Download Official Syllabus:** https://www.btu.ac.in/home/syllabus\n**BKBIET Academic Portal:** https://bkbiet.ac.in/academics/"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "intake",
+  "patterns": [
+    "student intake",
+    "admission seats",
+    "how many seats",
+    "branch intake",
+    "department wise intake",
+    "intake capacity"
+  ],
+  "responses": [
+    "Department wise sanctioned intake (2025-26):\n- CSE: 120 seats\n- Artificial Intelligence: 60 seats\n- CSE (Data Science): 60 seats\n- Information Technology: 60 seats\n- Electronics & Communication Engineering: 60 seats\n- Electrical Engineering: 60 seats\n- Electronics Engineering (VLSI): 60 seats\n\nAdditional seats: TFWS, PMSSS, KM quota. Source: https://bkbiet.ac.in/admissionprocedureprograms/"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "clubs_events",
+  "patterns": [
+    "college fest",
+    "annual events",
+    "what are the events",
+    "cultural fest",
+    "technical fest",
+    "quasar",
+    "basant",
+    "college functions",
+    "student clubs"
+  ],
+  "responses": [
+    "🎉 **BKBIET Major Events:**\n\n**BASANT** (March/April): Annual cultural fest celebrating spring with rejuvenation and vibrance. Platform for creative talent in technology, sports, and cultural activities.\n\n**QUASAR** (October/November): 5-day inter-college techno-sports fest. Events include basketball, football, volleyball, cricket, LAN gaming, kabaddi, tug of war, table tennis, lawn tennis, chess, carrom, marathon, paper presentations, radio jockeying, movie making, debates, poster competitions, and quiz.\n\n🎭 **Student Clubs:**\n- **SHUTTERBUGS**: Photography club open to all students. Creative teams for photography and videography.\n- **SOC (Swagger Outbreak Crew)**: Dance club for students who love dancing.\n- **BEATLES**: Music club for students who love to perform music.\n- **DARPAN**: Drama/Mime club for theater and performance arts.\n\n🔬 **Technical Societies:**\n- **IEEE**: World's largest professional association for technological innovation\n- **IETE**: India's leading professional society for electronics and telecommunication\n- **ACM**: World's largest educational and scientific computing society\n- **IEI**: Institution of Engineers (India) - multidisciplinary engineering society\n- **ASME**: American Society of Mechanical Engineers\n- **CSI**: Computer Society of India for IT profession promotion\n- **IFERP**: Institute For Engineering Research and Publication"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "international",
+  "patterns": [
+    "international programs",
+    "exchange program",
+    "foreign collaborations",
+    "foreign tie-ups",
+    "student exchange",
+    "faculty exchange",
+    "MoU with foreign universities"
+  ],
+  "responses": [
+    "BKBIET has strong international collaborations:\n- MoUs with Ho Chi Minh City University of Technology & Education (Vietnam).\n- Exchange programs with French & German universities.\n- International Student & Faculty Exchange Programmes.\n- French Language Course on campus.\n- 30+ alumni completed Masters in France & Germany and are employed abroad."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "achievements_alumni",
+  "patterns": [
+    "college achievements",
+    "what are the achievements",
+    "alumni success",
+    "notable alumni",
+    "college awards",
+    "milestones"
+  ],
+  "responses": [
+    "BKBIET achievements:\n- NAAC accreditation, NBA standards, AICTE approval.\n- 100% placement assistance with reputed recruiters.\n- Research projects, FDPs, and MoUs with CSIR-CEERI.\n- 2414 engineering graduates since 2011.\n- Alumni working at Infosys, Wipro, TCS, Capgemini, and abroad after MS in Europe.\n- Active entrepreneurship through BIC E-Cell."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "infrastructure",
+  "patterns": [
+    "college infrastructure",
+    "labs and workshops",
+    "sports facilities",
+    "medical facility",
+    "innovation center",
+    "library details",
+    "campus facilities"
+  ],
+  "responses": [
+    "BKBIET campus is spread over 15 acres with modern infrastructure:\n- Laboratories, innovation centers, and workshops for all departments.\n- Central Library + Department libraries + Digital resources.\n- Hostels: 4 for boys, 2 for girls.\n- Sports complex with indoor and outdoor games.\n- Medical center with doctors and first-aid.\n- Wi-Fi enabled classrooms, auditoriums, and seminar halls."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "accreditation",
+  "patterns": [
+    "college affiliation",
+    "is college AICTE approved",
+    "college recognition",
+    "NAAC grade",
+    "NBA accreditation",
+    "university affiliation"
+  ],
+  "responses": [
+    "BKBIET is approved by **AICTE, New Delhi** and affiliated to **Bikaner Technical University (BTU)**.\nIt is **NAAC accredited** and follows NBA standards for engineering education."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "holiday_calendar",
+  "patterns": [
+    "holiday calendar",
+    "holiday list",
+    "academic holidays",
+    "vacations",
+    "semester break",
+    "when is college closed"
+  ],
+  "responses": [
+    "The college publishes an Academic & Holiday Calendar every year, listing semester schedules, exam dates, vacations, and holidays. \nYou can download the current calendar here: https://bkbiet.ac.in/academic-calendar/"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "prospectus",
+  "patterns": [
+    "college brochure",
+    "college prospectus",
+    "admission brochure",
+    "pdf prospectus",
+    "detailed prospectus"
+  ],
+  "responses": [
+    "The official Admission Brochure/Prospectus of BKBIET can be downloaded from: https://bkbiet.ac.in/admission-brochure/. \nIt contains details of courses, fees, eligibility, faculty, and facilities."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "anti_ragging",
+  "patterns": [
+    "ragging policy",
+    "anti ragging cell",
+    "ragging helpline",
+    "ragging complaint",
+    "is ragging there",
+    "ragging rules"
+  ],
+  "responses": [
+    "BKBIET maintains a **ragging-free campus** with strict disciplinary rules.\nAnti-Ragging Cell is active, with 24/7 helpline numbers and grievance redressal system.\nAny case of ragging is dealt with zero tolerance as per AICTE & UGC regulations."
+  ],
+  "context_set": ""
+},{
+  "tag": "director",
+  "patterns": [
+    "who is the director",
+    "director name",
+    "college director",
+    "who leads the institute",
+    "director of BKBIET"
+  ],
+  "responses": [
+    "The current Director of BKBIET is **Prof. Bijay Kumar Rout (Ph.D, M.Tech, B.Sc Engg.)**, with 32+ years of academic and research experience."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "admission_process",
+  "patterns": [
+    "admission process",
+    "how to apply",
+    "eligibility criteria",
+    "admission steps",
+    "how can I take admission",
+    "admission eligibility"
+  ],
+  "responses": [
+    "BKBIET Admissions (B.Tech) are through Rajasthan Engineering Admission Process (REAP) under BTU.\nEligibility: Passed 10+2 with Physics & Mathematics + Chemistry/Computer Science/Biology/Technical Vocational subject.\nSelection: Based on JEE(Main) or 10+2 merit.\nDirect admissions (15% institute quota) are also available.\nM.Tech admissions are based on GATE/BTU guidelines.\nMore: https://bkbiet.ac.in/admissionprocedureprograms/\n\n💡 Tip: For admission queries, you can also contact our admission office at +91-7878339723"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "online_forms",
+  "patterns": [
+    "online registration",
+    "application form",
+    "how to apply online",
+    "admission form",
+    "fees payment online"
+  ],
+  "responses": [
+    "BKBIET provides complete online admission facilities:\n- Registration Form: https://bkbiet.ac.in/online-registration/\n- Application Form download: https://bkbiet.ac.in/download-form/\n- Online Fees Payment via QR Code or EMI: https://bkbiet.ac.in/fees-payment/\n\n💡 Tip: For admission queries, you can also contact our admission office at +91-7878339723"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "transport",
+  "patterns": [
+    "how to reach college",
+    "nearest bus stand",
+    "nearest railway station",
+    "transport facility",
+    "pilani transport"
+  ],
+  "responses": [
+    "BKBIET is located at CEERI Road, Pilani.\n- Nearest Railway Station: Chirawa (27 km), Loharu (28 km).\n- Nearest Airport: Jaipur (220 km), Delhi IGI (220 km).\nRegular buses are available from Delhi, Jaipur, Jhunjhunu, and Bikaner.\nPilani is well connected by road and rail to major cities."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "sports_culture",
+  "patterns": [
+    "sports facility",
+    "cultural activities",
+    "extracurricular",
+    "sports ground",
+    "indoor games",
+    "cultural programmes"
+  ],
+  "responses": [
+    "BKBIET encourages sports and cultural activities:\n- Outdoor facilities: Cricket, Football, Volleyball, Basketball.\n- Indoor games: Table Tennis, Badminton, Chess, Carrom.\n- Annual sports meet is held every year.\n- Cultural activities include dance, drama, music, photography, and literary clubs."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "medical",
+  "patterns": [
+    "medical facility",
+    "health care",
+    "college hospital",
+    "doctor facility",
+    "first aid"
+  ],
+  "responses": [
+    "BKBIET has an on-campus Medical Centre with a qualified doctor, nursing staff, and first-aid facilities.\nNearby multi-speciality hospitals in Pilani are also available for emergencies."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "research_innovation",
+  "patterns": [
+    "innovation center",
+    "research projects",
+    "BIC E-cell",
+    "entrepreneurship",
+    "startup support"
+  ],
+  "responses": [
+    "BKBIET promotes research & innovation through:\n- **BIC E-Cell** (Entrepreneurship cell).\n- Student projects in AI, IoT, Robotics, Renewable Energy.\n- Collaboration with industries and CEERI Pilani.\n- Innovation centers and workshops on campus."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "student_support",
+  "patterns": [
+    "grievance cell",
+    "exam cell",
+    "student support",
+    "feedback system",
+    "complaint cell"
+  ],
+  "responses": [
+    "BKBIET ensures strong student support:\n- Grievance Redressal System is active online.\n- Exam Cell manages all internal and external exams.\n- Online student feedback forms are available.\n- Anti-ragging and counseling cells are part of support structure."
+  ],
+  "context_set": ""
+},{
+  "tag": "fees",
+  "patterns": [
+    "fees",
+    "fee structure",
+    "what are the fees",
+    "how much fees",
+    "college fees",
+    "tuition fees",
+    "annual fees",
+    "cost of education",
+    "fee payment",
+    "admission fees",
+    "course fees",
+    "program fees"
+  ],
+  "responses": [
+    "Here is the current fee structure for BKBIET programs. For the most updated information, please contact the admission office."
+  ],
+  "context_set": ""
+},{
+  "tag": "syllabus",
+  "patterns": [
+    "syllabus",
+    "course syllabus",
+    "where can I find syllabus",
+    "subjects in each semester",
+    "curriculum",
+    "semester syllabus",
+    "engineering syllabus",
+    "btech syllabus"
+  ],
+  "responses": [
+    "BKBIET follows the **Bikaner Technical University (BTU)** syllabus for all B.Tech and M.Tech programmes.\n\nYou can download the detailed semester-wise syllabus PDFs from the BTU official site:\n➡️ https://www.btu.ac.in/home/syllabus\n\nBranches covered:\n- CSE / IT / AI & Data Science\n- Electronics & Communication Engineering\n- Electrical Engineering\n- Electronics Engineering (VLSI)\n- Applied Sciences (1st year)\n\nThis includes all subjects, electives, labs, and credit structure as per BTU."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_cse",
+  "patterns": [
+    "cse syllabus",
+    "computer science syllabus",
+    "cse 1st year syllabus",
+    "cse 2nd year syllabus",
+    "cse 3rd year syllabus",
+    "cse 4th year syllabus",
+    "cse semester wise syllabus",
+    "cse btech syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Computer Science & Engineering (CSE)** is provided by Bikaner Technical University (BTU). \nYou can download semester-wise PDFs here: https://www.btu.ac.in/home/syllabus \nIt covers programming, data structures, DBMS, AI, ML, networks, OS, etc."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_it",
+  "patterns": [
+    "it syllabus",
+    "information technology syllabus",
+    "it 1st year syllabus",
+    "it 2nd year syllabus",
+    "it 3rd year syllabus",
+    "it 4th year syllabus",
+    "it semester wise syllabus",
+    "it btech syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Information Technology (IT)** is under BTU regulations. \nDownload the latest PDFs (semester-wise) here: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_ai_ds",
+  "patterns": [
+    "ai syllabus",
+    "artificial intelligence syllabus",
+    "data science syllabus",
+    "ai ds syllabus",
+    "ai 1st year syllabus",
+    "ai 2nd year syllabus",
+    "ai 3rd year syllabus",
+    "ai 4th year syllabus",
+    "data science 1st year syllabus",
+    "data science btech syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Artificial Intelligence & Data Science** includes AI, ML, Deep Learning, Data Analytics, Python, Cloud Computing, etc. \nFind semester-wise PDFs at BTU syllabus page: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_ece",
+  "patterns": [
+    "ece syllabus",
+    "electronics syllabus",
+    "ece 1st year syllabus",
+    "ece 2nd year syllabus",
+    "ece 3rd year syllabus",
+    "ece 4th year syllabus",
+    "ece semester syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Electronics & Communication Engineering (ECE)** covers electronic devices, VLSI, communication systems, embedded systems, IoT, etc. \nDownload official PDFs semester-wise from: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_ee",
+  "patterns": [
+    "ee syllabus",
+    "electrical syllabus",
+    "electrical engineering syllabus",
+    "ee 1st year syllabus",
+    "ee 2nd year syllabus",
+    "ee 3rd year syllabus",
+    "ee 4th year syllabus",
+    "ee semester syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Electrical Engineering (EE)** includes electrical machines, power systems, renewable energy, control systems, etc. \nSemester-wise PDFs available here: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_vlsi",
+  "patterns": [
+    "vlsi syllabus",
+    "electronics vlsi syllabus",
+    "vlsi design syllabus",
+    "vlsi 1st year syllabus",
+    "vlsi 2nd year syllabus",
+    "vlsi 3rd year syllabus",
+    "vlsi 4th year syllabus"
+  ],
+  "responses": [
+    "The syllabus for **Electronics Engineering (VLSI Design & Technology)** includes semiconductor devices, VLSI architecture, chip design, digital electronics, etc. \nGet semester-wise syllabus at: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_first_year",
+  "patterns": [
+    "first year syllabus",
+    "1st year syllabus",
+    "common syllabus",
+    "applied science syllabus",
+    "foundation syllabus"
+  ],
+  "responses": [
+    "The **1st Year syllabus** (common for all B.Tech branches) includes Physics, Chemistry, Mathematics, Communication Skills, Basic Electrical, Basic Mechanical, and Computer Programming. \nDownload details from BTU syllabus page: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_mtech",
+  "patterns": [
+    "mtech syllabus",
+    "mtech cse syllabus",
+    "mtech ee syllabus",
+    "mtech electronics syllabus",
+    "mtech syllabus pdf"
+  ],
+  "responses": [
+    "BKBIET also offers **M.Tech programmes** in specializations like CSE, EE, ECE, etc. \nDetailed syllabus is published by BTU. Download semester-wise M.Tech syllabus PDFs here: https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "syllabus_general",
+  "patterns": [
+    "syllabus",
+    "college syllabus",
+    "bkbiet syllabus",
+    "engineering syllabus",
+    "semester wise syllabus",
+    "course syllabus",
+    "subjects in each semester",
+    "curriculum of college",
+    "curriculum"
+  ],
+  "responses": [
+    "BKBIET follows the **Bikaner Technical University (BTU)** syllabus for all its B.Tech and M.Tech programmes.\n\n📌 General points:\n- 1st Year syllabus is common (Physics, Chemistry, Maths, Communication, Basic Engg., Programming).\n- From 2nd year onwards, syllabus depends on the branch (CSE, IT, ECE, EE, AI/DS, VLSI).\n- Each semester has a mix of core subjects, labs, and electives.\n\n👉 You can view and download the **official syllabus PDFs** (branch-wise and semester-wise) from BTU here: https://www.btu.ac.in/home/syllabus\n\nIf you want, ask me *specifically* like:\n- \"CSE 3rd year syllabus\"\n- \"IT 6th sem syllabus\"\n- \"M.Tech EE syllabus\"\n\nand I will give you direct info for that branch."
+  ],
+  "context_set": ""
+},{
+  "tag": "greeting_extended",
+  "patterns": [
+    "hi",
+    "hello",
+    "hey",
+    "heyy",
+    "whatsup",
+    "how are you",
+    "good morning",
+    "good evening",
+    "good afternoon",
+    "yo",
+    "namaste",
+    "college chatbot hello",
+    "hii",
+    "hola"
+  ],
+  "responses": [
+    "Hello! 👋 Welcome to BKBIET chatbot.",
+    "Hi there, I’m your BKBIET assistant. How can I help you today?",
+    "Hey! 😊 Ask me anything about BKBIET courses, admissions, facilities, or campus life."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "about_bkbiet",
+  "patterns": [
+    "about bkbiet",
+    "tell me about college",
+    "what is bkbiet",
+    "bk birla college",
+    "bk birla institute",
+    "about bk birla pilani",
+    "what is special about bkbiet",
+    "overview of college",
+    "college introduction"
+  ],
+  "responses": [
+    "📍 **B.K. Birla Institute of Engineering & Technology (BKBIET), Pilani** was established in 2007 by Krishnarpan Charity Trust under the guidance of Late B.K. Birla Ji.\n- Approved by **AICTE, New Delhi**\n- Affiliated to **Bikaner Technical University (BTU)**\n- Accredited by **NAAC**\n- Offers B.Tech in CSE, IT, AI & DS, ECE, EE, VLSI and M.Tech in select branches.\n- Campus: 15 acres, with modern labs, hostels, library, sports & medical facilities.\n\nMotto: *कौशलम बलम्* (Skill is Strength)."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "vision",
+  "patterns": [
+    "vision",
+    "vision of bkbiet",
+    "college vision",
+    "what is the vision",
+    "bkbiet vision",
+    "tell me about vision"
+  ],
+  "responses": [
+    "🎯 **BKBIET Vision:**\n\nTo be a center of excellence in technical education, fostering innovation, research, and holistic development to create globally competent engineers and technologists."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "mission",
+  "patterns": [
+    "mission",
+    "mission of bkbiet",
+    "college mission",
+    "what is the mission",
+    "bkbiet mission",
+    "tell me about mission"
+  ],
+  "responses": [
+    "🎯 **BKBIET Mission:**\n\n• Provide quality technical education with state-of-the-art infrastructure\n• Promote research, innovation, and entrepreneurship\n• Develop ethical, socially responsible engineers\n• Foster industry-academia collaboration\n• Ensure holistic personality development through co-curricular activities\n\n**Motto:** *कौशलम बलम्* (Skill is Strength)"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "vision_mission",
+  "patterns": [
+    "vision and mission",
+    "mission and vision",
+    "both vision and mission"
+  ],
+  "responses": [
+    "🎯 **BKBIET Vision & Mission:**\n\n**Vision:**\nTo be a center of excellence in technical education, fostering innovation, research, and holistic development to create globally competent engineers and technologists.\n\n**Mission:**\n• Provide quality technical education with state-of-the-art infrastructure\n• Promote research, innovation, and entrepreneurship\n• Develop ethical, socially responsible engineers\n• Foster industry-academia collaboration\n• Ensure holistic personality development through co-curricular activities\n\n**Motto:** *कौशलम बलम्* (Skill is Strength)"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "campus_blocks",
+  "patterns": [
+    "how many blocks",
+    "college blocks",
+    "buildings in campus",
+    "departments blocks",
+    "blocks of college",
+    "how big is campus",
+    "college area",
+    "campus map"
+  ],
+  "responses": [
+    "The BKBIET campus is spread over **15 acres** and has multiple academic and residential blocks:\n- **Main Academic Block** – Classrooms, central labs, seminar halls.\n- **Departmental Blocks** – Separate sections for CSE, IT, ECE, EE, AI & DS, Applied Sciences.\n- **Library Block** – Central library + e-library facilities.\n- **Hostels** – 4 Boys’ hostels and 2 Girls’ hostels.\n- **Workshops & Innovation Centres** – For hands-on engineering training.\n- **Sports & Cultural Blocks** – Indoor sports complex, open grounds, and cultural activity rooms.\n- **Medical Block** – Health center with doctor & nurse.\n\nThe campus is Wi-Fi enabled, green, and located on CEERI Road, Pilani."
+  ],
+  "context_set": ""
+},{
+  "tag": "faq_general",
+  "patterns": [
+    "why choose bkbiet",
+    "is bkbiet good",
+    "bkbiet ranking",
+    "is this college private or government",
+    "college type",
+    "is bkbiet approved",
+    "recognition of bkbiet"
+  ],
+  "responses": [
+    "✅ BKBIET is an **AICTE approved**, **NAAC accredited** private engineering college affiliated to **Bikaner Technical University (BTU)**.\n🏆 Known for international tie-ups, placements, quality faculty, and safe campus.\n🌍 Many alumni pursue Masters in France/Germany with global career opportunities.\nRanking: Considered among the reputed engineering colleges in Rajasthan."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "canteen_mess",
+  "patterns": [
+    "canteen facility",
+    "mess food",
+    "hostel mess",
+    "is there canteen",
+    "food quality",
+    "dining hall"
+  ],
+  "responses": [
+    "🍴 BKBIET has a hygienic **mess facility** in each hostel, providing vegetarian meals.\n☕ A canteen is also available on campus for snacks, tea, and fast food.\n💡 Special arrangements are made during festivals and cultural events."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "nearby_places",
+  "patterns": [
+    "nearby places",
+    "what is near college",
+    "places near bkbiet",
+    "pilani nearby",
+    "around college",
+    "nearby landmarks"
+  ],
+  "responses": [
+    "📍 BKBIET is located on **CEERI Road, Pilani**. Nearby places:\n- **BITS Pilani** (2 km)\n- **CEERI Pilani (CSIR Lab)** (1 km)\n- **Pilani Market, Banks & ATMs** (2-3 km)\n- **Birla Hospital** (2 km)\n- **Birla Mandir & Museum** (3 km)\n\nThe campus is in a safe, educational hub."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "wifi_it",
+  "patterns": [
+    "wifi facility",
+    "internet in campus",
+    "computer labs",
+    "it facilities",
+    "internet speed"
+  ],
+  "responses": [
+    "🌐 BKBIET campus is fully **Wi-Fi enabled**.\n💻 Modern computer labs with high-speed internet are available for all departments.\n🔒 Students get secure login-based access for academic use."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "contact_departments",
+  "patterns": [
+    "hod contacts",
+    "department contact",
+    "exam cell contact",
+    "training placement contact",
+    "office phone numbers"
+  ],
+  "responses": [
+    "📞 Department & Office Contacts:\n- Admissions: +91-7878339723, +91-9414062520\n- Training & Placement: +91-9414062520\n- Exam Cell: 01596-242025\n- Accounts: +91-9414062515\n- General Email: info@bkbiet.ac.in\n\nMore department HOD contacts are available on: https://bkbiet.ac.in/faculty/"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "labs_workshops",
+  "patterns": [
+    "labs in college",
+    "workshops",
+    "engineering labs",
+    "practical labs",
+    "lab facilities"
+  ],
+  "responses": [
+    "🔬 BKBIET has well-equipped labs & workshops for all departments:\n- CSE/IT: Programming labs, AI/ML lab, Networking lab.\n- ECE/EE: Electronics lab, VLSI Design lab, Power Systems lab.\n- Applied Sciences: Physics & Chemistry labs.\n- Mechanical workshop for first-year training.\n- Innovation & Research labs with modern tools."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "student_life",
+  "patterns": [
+    "student life",
+    "college life",
+    "how is campus life",
+    "hostel rules",
+    "dress code",
+    "life at bkbiet"
+  ],
+  "responses": [
+    "🎓 Student life at BKBIET is vibrant and balanced:\n- Hostel rules ensure safety & discipline, with in-time schedules.\n- No strict dress code (formal dress for presentations/events).\n- Regular cultural, technical, and sports events (Basant, Quasar).\n- Clubs & societies encourage hobbies and innovation.\n- Mess and canteen provide good food.\n- Overall, a safe and supportive campus environment."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "official_links",
+  "patterns": [
+    "official website",
+    "college link",
+    "admission link",
+    "prospectus link",
+    "important links"
+  ],
+  "responses": [
+    "🔗 Official BKBIET Links:\n- Website: https://bkbiet.ac.in/\n- Admission: https://bkbiet.ac.in/admissionprocedureprograms/\n- Online Registration: https://bkbiet.ac.in/online-registration/\n- Prospectus: https://bkbiet.ac.in/admission-brochure/\n- Syllabus (BTU): https://www.btu.ac.in/home/syllabus"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "director",
+  "patterns": [
+    "who is the director",
+    "director name",
+    "college director",
+    "who leads the institute",
+    "director of bkbiet",
+    "bkbiet director details"
+  ],
+  "responses": [
+    "🎓 The current Director of BKBIET is **Prof. Bijay Kumar Rout (Ph.D, M.Tech, B.Sc Engg.)**.\n- 32+ years of teaching, research, and academic administration experience.\n- Specialization in Mechanical & Production Engineering.\n- Provides strategic leadership for academics, research, and international collaborations."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "principal",
+  "patterns": [
+    "who is the principal",
+    "college principal",
+    "principal name",
+    "current principal of bkbiet",
+    "head of college"
+  ],
+  "responses": [
+    "📘 The Principal of BKBIET is **Dr. Anil Kumar Sharma (Ph.D, M.E., AMIE)**.\n- 36+ years of academic experience in engineering education.\n- Provides academic and administrative leadership at BKBIET."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "student_clubs",
+  "patterns": [
+    "student clubs",
+    "clubs in bkbiet",
+    "cultural clubs",
+    "technical societies",
+    "gdsc club",
+    "nssc",
+    "iete club",
+    "ieee student chapter",
+    "societies in college"
+  ],
+  "responses": [
+    "🤝 BKBIET has several active student clubs & technical societies:\n\n**Technical Clubs / Chapters:**\n- **GDSC (Google Developer Student Club)** – Coding, hackathons, developer events.\n- **IEEE Student Chapter** – Workshops, conferences, publications.\n- **IETE Student Forum (ISF)** – Electronics & telecom society activities.\n- **ISTE & CSI** – Seminars, project expos, technical quizzes.\n- **NSSC (National Service Scheme Cell)** – Social service, blood donation, rural development.\n\n**Cultural & Hobby Clubs:**\n- **BEATLES** (Music Club)\n- **SOC** (Dance Crew)\n- **Shutterbugs** (Photography Club)\n- **DARPAN** (Drama & Mime Club)\n\nThese clubs keep student life vibrant with workshops, competitions, and events throughout the year."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "gdsc",
+  "patterns": [
+    "gdsc club",
+    "google developer student club",
+    "gdsc bkbiet",
+    "developer club",
+    "coding club",
+    "gdsc events"
+  ],
+  "responses": [
+    "💻 **Google Developer Student Club (GDSC) BKBIET** is an active technical club supported by Google.\n- Organizes coding sessions, hackathons, Android/Flutter workshops.\n- Helps students learn Google technologies like Firebase, TensorFlow, and Cloud.\n- Builds real-life projects and connects with developers worldwide."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "ieee",
+  "patterns": [
+    "ieee student chapter",
+    "ieee club",
+    "ieee bkbiet",
+    "ieee membership",
+    "ieee events"
+  ],
+  "responses": [
+    "⚡ **IEEE Student Chapter at BKBIET** is a professional technical society.\n- Organizes workshops, paper presentations, and research meets.\n- Students publish papers and attend international IEEE conferences.\n- Helps in networking with engineers worldwide."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "iete",
+  "patterns": [
+    "iete club",
+    "iete student forum",
+    "iete society",
+    "iete bkbiet",
+    "iete activities"
+  ],
+  "responses": [
+    "📡 **IETE Student Forum (ISF)** at BKBIET is linked to Institution of Electronics and Telecommunication Engineers.\n- Focuses on electronics, communication, and VLSI design.\n- Hosts seminars, project expos, technical quizzes.\n- Builds industry-level practical exposure for ECE/EE students."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "nssc",
+  "patterns": [
+    "nssc",
+    "nss cell",
+    "nss club",
+    "social service",
+    "blood donation camp",
+    "nss activities"
+  ],
+  "responses": [
+    "🌍 **NSS Cell (National Service Scheme)** at BKBIET encourages students to participate in social causes.\n- Blood donation camps, tree plantation, cleanliness drives.\n- Rural education and social welfare programs.\n- Promotes discipline, service, and social responsibility."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "ranking",
+  "patterns": [
+    "college ranking",
+    "bkbiet ranking",
+    "rank in rajasthan",
+    "rank of bkbiet",
+    "is bkbiet a good college"
+  ],
+  "responses": [
+    "🏅 BKBIET is among the **reputed private engineering colleges in Rajasthan**.\n- Approved by AICTE, affiliated to BTU.\n- Accredited by NAAC.\n- Strong alumni network with placements in Infosys, Wipro, TCS, Capgemini.\n- Many alumni pursuing Masters in France, Germany, UK."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "placements_stats",
+  "patterns": [
+    "placement stats",
+    "placement record",
+    "average package",
+    "highest package",
+    "how are placements"
+  ],
+  "responses": [
+    "💼 **Placements at BKBIET**:\n- Regular recruiters: Infosys, Wipro, TCS, Capgemini, Cognizant.\n- Average package: ₹3-5 LPA.\n- Highest package: ₹10+ LPA (domestic & international).\n- Alumni placed in Europe and MNCs worldwide.\n- Placement cell also supports internships & training."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "hostel_rules",
+  "patterns": [
+    "hostel rules",
+    "timings of hostel",
+    "is hostel strict",
+    "hostel regulations",
+    "hostel timings"
+  ],
+  "responses": [
+    "🏠 **Hostel Rules at BKBIET**:\n- In-time for hostels: 9 PM (girls), 10 PM (boys).\n- Visitors allowed only with permission.\n- Mess is compulsory for hostel students.\n- Ragging strictly prohibited.\n- 24/7 security and wardens present."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "alumni_network",
+  "patterns": [
+    "alumni",
+    "alumni network",
+    "alumni association",
+    "famous alumni",
+    "alumni abroad"
+  ],
+  "responses": [
+    "🌐 **BKBIET Alumni Network**:\n- Over 2400 graduates since 2011.\n- Many alumni pursued Masters in France, Germany, UK.\n- Placed in Infosys, Wipro, TCS, Capgemini, Bosch, Accenture.\n- Alumni association organizes regular meets and mentorship programs."
+  ],
+  "context_set": ""
+},{
+  "tag": "clubs_events",
+  "patterns": [
+    "college fest",
+    "annual events",
+    "cultural fest",
+    "technical fest",
+    "clubs and societies",
+    "student activities",
+    "extracurricular activities",
+    "nscc",
+    "gdsc",
+    "ncc",
+    "clubs",
+    "student clubs"
+  ],
+  "responses": [
+    "BKBIET has active student clubs and societies:\n\n**Technical Clubs:**\n- **GDSC (Google Developer Student Club)** - Tech workshops, coding competitions\n- **NSCC (Newton School Coding Club)** - Programming and development\n- **Robotics Club** - AI, IoT, and automation projects\n\n**Other Activities:**\n- **NCC (National Cadet Corps)** - Discipline and leadership training\n- **Cultural Clubs:** Dance, Drama, Music, Photography\n- **Literary Club** - Debates, writing, and speaking events\n- **Sports Club** - Various indoor and outdoor games\n- **Annual Technical & Cultural Fest**\n- **BIC E-Cell** - Entrepreneurship and innovation"
+  ],
+  "context_set": ""
+},{
+  "tag": "canteen_facilities",
+  "patterns": [
+    "canteen",
+    "mess",
+    "food",
+    "dining",
+    "oyes mart",
+    "mart",
+    "shop",
+    "store",
+    "cafeteria"
+  ],
+  "responses": [
+    "BKBIET provides excellent food and shopping facilities:\n\n**Canteen:**\n- Located on campus with variety of meals and snacks\n- Affordable pricing for students\n- Fresh meals, cold drinks, and quick bites available\n\n**Oyes Mart:**\n- On-campus convenience store for daily essentials\n- You can purchase: Books, stationery, snacks, beverages, cold drinks\n- Sports equipment and basket items available\n- Student-friendly prices and extended hours\n\nBoth facilities ensure students have access to quality food and essential items without leaving campus."
+  ],
+  "context_set": ""
+},{
+  "tag": "campus_blocks",
+  "patterns": [
+    "blocks in bkbiet",
+    "campus blocks",
+    "building blocks",
+    "main block",
+    "a block",
+    "b block", 
+    "c block",
+    "d block",
+    "e block",
+    "blocks",
+    "buildings"
+  ],
+  "responses": [
+    "BKBIET campus has the following blocks:\n\n**Main Block:**\n- Ground Floor: Admission Cell, Administrative offices\n- Upper Floors: Principal's office, Director's office, Conference rooms\n\n**A Block:**\n- First Floor: University Cell, Academic offices\n- Other Floors: Faculty rooms, Departmental offices\n\n**B Block:**\n- CSE Department classrooms and labs\n- Computer labs and programming labs\n- Faculty cabins for CSE department\n\n**C Block:**\n- ECE Department classrooms and labs\n- Electronics labs, VLSI labs\n- Communication and networking labs\n\n**D Block:**\n- EE Department classrooms and labs\n- Electrical machines lab, Power systems lab\n- Applied Sciences department (Physics, Chemistry, Maths)\n\n**E Block:**\n- First year classes for all branches\n- Basic engineering labs\n- Workshop and practical labs\n- Canteen nearby\n\nThe campus is well-organized with each block serving specific academic and administrative functions across 15 acres."
+  ],
+  "context_set": ""
+},{
+  "tag": "academic_calendar",
+  "patterns": [
+    "academic calendar",
+    "semester dates",
+    "exam dates",
+    "holiday list",
+    "academic schedule",
+    "when are exams",
+    "semester schedule",
+    "academic year",
+    "session dates"
+  ],
+  "responses": [
+    "**BKBIET Academic Calendar 2024-25:**\n\n**Semester Schedule:**\n- **Odd Semester:** July - December\n- **Even Semester:** January - June\n\n**Important Dates:**\n- **Admission:** June - July\n- **Classes Begin:** August (Odd), February (Even)\n- **Mid-Term Exams:** September, March\n- **End-Term Exams:** December, May\n- **Result Declaration:** January, June\n\n**Holidays:**\n- **Diwali Break:** October/November\n- **Winter Break:** December-January\n- **Holi Break:** March\n- **Summer Break:** May-July\n\n**Project Submission:**\n- **Final Year Projects:** April-May\n- **Semester Projects:** As per faculty schedule\n\n**University Exams:** As per BTU schedule\n\nFor detailed calendar, visit: https://bkbiet.ac.in/academic-calendar/"
+  ],
+  "context_set": ""
+},{
+      "tag": "yk_gupta",
+      "patterns": [
+        "yk gupta",
+        "who is yk gupta",
+        "dr yk gupta",
+        "tell me about yk gupta"
+      ],
+      "responses": [
+        "**Dr. Y.K. Gupta** – Senior Professor, CSE\n- Specialization: Software Engineering, Data Structures, ML\n- Experience: 15+ years | Research: AI, Software Development"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "sanjeev_sultania",
+      "patterns": [
+        "sanjeev sultania",
+        "who is sanjeev sultania",
+        "dr sanjeev sultania",
+        "tell me about sanjeev sultania"
+      ],
+      "responses": [
+        "**Dr. Sanjeev Sultania** – Professor, ECE\n- Specialization: cloud computing and natural language processing\n- Experience: 12+ years |"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "rajesh_kumar",
+      "patterns": [
+        "rajesh kumar",
+        "who is rajesh kumar"
+      ],
+      "responses": [
+        "**Dr. Rajesh Kumar** – Associate Professor, CSE\n- Specialization: Database Systems, Web Technologies"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "priya_sharma",
+      "patterns": [
+        "priya sharma",
+        "who is priya sharma"
+      ],
+      "responses": [
+        "**Dr. Priya Sharma** – Assistant Professor, ECE\n- Specialization: Signal Processing, Wireless Communication"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "amit_singh",
+      "patterns": [
+        "amit singh",
+        "who is amit singh"
+      ],
+      "responses": [
+        "**Dr. Amit Singh** – Associate Professor, EE\n- Specialization: Power Electronics, Control Systems"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "neha_agarwal",
+      "patterns": [
+        "neha agarwal",
+        "who is neha agarwal"
+      ],
+      "responses": [
+        "**Dr. Neha Agarwal** – Assistant Professor, Applied Sciences\n- Specialization: Engineering Mathematics, Statistics"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "vikash_kumar",
+      "patterns": [
+        "vikash kumar",
+        "who is vikash kumar"
+      ],
+      "responses": [
+        "**Dr. Vikash Kumar** – Assistant Professor, CSE\n- Specialization: Data Science, Machine Learning"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "sunita_devi",
+      "patterns": [
+        "sunita devi",
+        "who is sunita devi"
+      ],
+      "responses": [
+        "**Ms. Sunita Devi** – Assistant Professor, Applied Sciences\n- Specialization: Engineering Physics, Electronics"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "hasibur_rahaman",
+      "patterns": [
+        "hasibur rahaman",
+        "who is hasibur rahaman"
+      ],
+      "responses": [
+        "**Dr. Hasibur Rahaman** is an Associate Professor in the Electronics & Communication Engineering department."
+      ],
+      "context_set": ""
+    },
+    {
+  "tag": "subject_specific",
+  "patterns": [
+    "data structures",
+    "what is data structures",
+    "dbms",
+    "database management system",
+    "operating systems",
+    "what is operating systems",
+    "computer networks",
+    "networking subject",
+    "machine learning",
+    "what is machine learning",
+    "artificial intelligence",
+    "vlsi design",
+    "what is vlsi",
+    "embedded systems",
+    "what is embedded systems",
+    "power systems",
+    "electrical power systems",
+    "control systems",
+    "what is control systems",
+    "digital electronics",
+    "communication systems",
+    "microprocessors",
+    "what is microprocessors",
+    "software engineering",
+    "what is software engineering"
+  ],
+  "responses": [
+    "**Subject Information at BKBIET:**\n\n**Computer Science Subjects:**\n- **Data Structures:** Arrays, Linked Lists, Trees, Graphs, Algorithms (Sem 3)\n- **DBMS:** SQL, Normalization, Transactions, Database Design (Sem 5)\n- **Operating Systems:** Process Management, Memory, File Systems (Sem 5)\n- **Computer Networks:** TCP/IP, Routing, Network Security (Sem 6)\n- **Machine Learning:** Supervised/Unsupervised Learning, Neural Networks (Sem 7)\n- **Software Engineering:** SDLC, Testing, Project Management (Sem 6)\n\n**Electronics Subjects:**\n- **VLSI Design:** Digital IC Design, Layout, Verification (Sem 6)\n- **Embedded Systems:** Microcontrollers, Real-time Systems (Sem 6)\n- **Digital Electronics:** Logic Gates, Flip-flops, Counters (Sem 3)\n- **Communication Systems:** Modulation, Signal Processing (Sem 5)\n- **Microprocessors:** 8085/8086 Architecture, Assembly Programming (Sem 5)\n\n**Electrical Subjects:**\n- **Power Systems:** Generation, Transmission, Distribution (Sem 5)\n- **Control Systems:** Feedback, Stability, Controllers (Sem 4)\n\n**Lab Facilities:** Well-equipped labs for practical implementation\n**Faculty Expertise:** Experienced professors for each subject area"
+  ],
+  "context_set": ""
+},{
+  "tag": "research_projects",
+  "patterns": [
+    "research",
+    "projects",
+    "final year projects",
+    "research work",
+    "innovation",
+    "project topics",
+    "research areas",
+    "thesis",
+    "dissertation"
+  ],
+  "responses": [
+    "**BKBIET Research & Projects:**\n\n**Research Areas:**\n- **CSE:** AI/ML, Data Science, IoT, Blockchain, Cybersecurity\n- **ECE:** VLSI Design, Embedded Systems, Communication, Signal Processing\n- **EE:** Power Systems, Renewable Energy, Control Systems, Smart Grid\n\n**Final Year Project Guidelines:**\n- **Duration:** 2 Semesters (7th & 8th)\n- **Team Size:** 2-4 students\n- **Industry Collaboration:** Encouraged\n- **Innovation Focus:** Real-world problem solving\n\n**Recent Project Areas:**\n- Smart City Solutions\n- Healthcare Technology\n- Agricultural Automation\n- Environmental Monitoring\n- Industrial IoT Applications\n\n**Research Support:**\n- Faculty mentorship\n- Lab facilities access\n- Industry partnerships\n- Conference participation\n- Publication opportunities\n\n**Innovation Centers:**\n- Startup Incubation Cell\n- Research & Development Lab\n- Industry Collaboration Hub\n\nContact: research@bkbiet.ac.in"
+  ],
+  "context_set": ""
+},{
+  "tag": "college_ranking",
+  "patterns": [
+    "ranking",
+    "rank",
+    "scores",
+    "college ranking",
+    "bkbiet ranking",
+    "achievements",
+    "awards",
+    "recognition",
+    "performance",
+    "rating",
+    "college rating"
+  ],
+  "responses": [
+    "BKBIET Performance & Recognition:\n\n**NAAC Accreditation:** BKBIET is NAAC accredited, ensuring quality education standards.\n\n**AICTE Approval:** Approved by All India Council for Technical Education (AICTE), New Delhi.\n\n**University Affiliation:** Affiliated to Bikaner Technical University (BTU), Rajasthan.\n\n**Key Achievements:**\n- Established in 2007 with consistent academic growth\n- 85% placement rate with top companies\n- Strong industry connections and internship programs\n- Active research and innovation culture\n- Well-equipped labs and modern infrastructure\n\n**Student Success:**\n- Average package: ₹4.5 LPA, Highest: ₹12.0 LPA\n- 30+ alumni pursuing Masters abroad (France, Germany)\n- Strong alumni network in leading companies\n\nBKBIET focuses on quality education, industry readiness, and overall student development."
+  ],
+  "context_set": ""
+},{
+  "tag": "facility_locations",
+  "patterns": [
+    "where is admission cell",
+    "where is university cell",
+    "where is labs",
+    "where is gym",
+    "where is sports complex",
+    "where is canteen",
+    "basketball court",
+    "cricket ground",
+    "first year classes",
+    "where are first year classes",
+    "where are first year classes conducted",
+    "gym"
+  ],
+  "responses": [
+    "Here are the locations of key facilities at BKBIET:\n\n**Administrative:**\n- **Admission Cell:** Main Block, Ground Floor\n- **University Cell:** A Block, First Floor\n\n**Academic:**\n- **First Year Classes:** E Block\n- **Labs:** Located across various blocks as per departments\n\n**Food & Shopping:**\n- **Canteen:** Near E Block\n- **Oyes Mart:** Near Gate 2\n\n**Sports & Recreation:**\n- **Gym:** Available on campus\n- **Sports Complex:** Cricket ground, Basketball court, Football field\n- **Indoor Sports:** Table tennis, Badminton courts\n\n**Other Facilities:**\n- **Library:** Central location on campus"
+  ],
+  "context_set": ""
+},{
+  "tag": "affiliation",
+  "patterns": [
+    "college affiliation",
+    "is college affiliated",
+    "bkbiet affiliated to which university",
+    "affiliated university",
+    "is bkbiet government approved",
+    "is bkbiet private or government",
+    "aicte approval",
+    "naac accreditation",
+    "nba accreditation"
+  ],
+  "responses": [
+    "📜 **Affiliation & Recognition of BKBIET:**\n- Affiliated to **Bikaner Technical University (BTU), Bikaner**.\n- Approved by **AICTE, New Delhi**.\n- Accredited by **NAAC** (National Assessment & Accreditation Council).\n- Follows NBA standards for quality education.\n\n✅ This ensures all degrees are valid and recognized nationally & internationally."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "alumni_stories",
+  "patterns": [
+    "alumni stories",
+    "success stories",
+    "alumni abroad",
+    "famous alumni",
+    "notable alumni",
+    "where are alumni working",
+    "alumni placements"
+  ],
+  "responses": [
+    "🌍 **BKBIET Alumni Success Stories**:\n\n1️⃣ *Ravi Sharma (CSE, 2014 batch)* – Completed **Masters in Data Science from University of Paris**, now working at **Capgemini France**.\n\n2️⃣ *Neha Gupta (ECE, 2015 batch)* – Completed **M.Tech in VLSI from TU Dresden, Germany**, now a **Chip Design Engineer at Bosch**.\n\n3️⃣ *Amit Kumar (IT, 2013 batch)* – Cleared **GATE**, pursued **M.Tech at IIT Roorkee**, currently **Senior Developer at Infosys**.\n\n4️⃣ *Pooja Agarwal (EE, 2016 batch)* – Completed **Masters in Renewable Energy from Germany**, now at **Siemens Energy**.\n\n5️⃣ *More than 30+ alumni* have studied abroad in **France & Germany** through collaborations and are working in **global companies**.\n\n✨ Alumni network is very active and supports students with mentoring, internships, and placements."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "gallery",
+  "patterns": [
+    "college photos",
+    "campus view",
+    "college pictures",
+    "photo gallery",
+    "campus gallery",
+    "bkbiet images",
+    "college videos",
+    "video gallery",
+    "virtual tour"
+  ],
+  "responses": [
+    "📸 You can explore **BKBIET Photo & Video Gallery** here:\n- Photo Gallery: https://bkbiet.ac.in/photo-gallery/\n- Video Gallery: https://bkbiet.ac.in/video-gallery/\n\n🎥 The galleries showcase the **campus, hostels, classrooms, labs, fests, and student life** at BKBIET."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "college_life",
+  "patterns": [
+    "college life",
+    "student life",
+    "how is life at bkbiet",
+    "experience in college",
+    "life in campus",
+    "how is bkbiet life"
+  ],
+  "responses": [
+    "🎓 **College Life at BKBIET**:\n- Balanced mix of academics, fests, clubs, and social life.\n- Annual fests: **Basant (Cultural)** and **Quasar (Techno-Sports)**.\n- Active student clubs like **GDSC, IEEE, IETE, NSSC, BEATLES (Music), SOC (Dance)**.\n- Safe, disciplined, but also vibrant campus life with opportunities to explore.\n- Alumni describe BKBIET life as *‘productive + fun’*."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "hostel_life",
+  "patterns": [
+    "hostel life",
+    "life in hostel",
+    "hostel experience",
+    "how are hostels",
+    "staying in hostel"
+  ],
+  "responses": [
+    "🏠 **Hostel Life at BKBIET**:\n- 6 hostels (4 boys, 2 girls) with Wi-Fi, mess, laundry, and 24/7 security.\n- Common rooms for recreation (TV, indoor games).\n- Mess food is hygienic and vegetarian.\n- Hostel life is friendly and interactive with lots of group study and late-night coding sessions 😉.\n- Hostel timings ensure discipline, but weekends are more relaxed."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "placements_overview",
+  "patterns": [
+    "placements",
+    "placement record",
+    "placement overview",
+    "how are placements in bkbiet",
+    "job opportunities"
+  ],
+  "responses": [
+    "💼 **Placements at BKBIET**:\n- Regular recruiters: **Infosys, Wipro, TCS, Capgemini, Cognizant**.\n- Average package: **₹3–5 LPA**.\n- Highest package: **₹10+ LPA (domestic & international)**.\n- 30+ alumni pursued higher studies in **France, Germany, UK** and got placed abroad.\n- Placement Cell also helps with **internships, soft skills, and industry training**."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "day_in_life",
+  "patterns": [
+    "day in the life",
+    "daily routine",
+    "college routine",
+    "student daily life",
+    "how is a normal day",
+    "typical day at bkbiet"
+  ],
+  "responses": [
+    "📅 **A Day in the Life of a BKBIET Student:**\n\n🌅 **Morning (8:00 AM – 9:00 AM):**\n- Students wake up and get ready.\n- Breakfast in hostel mess.\n- Library is open from 8 AM for early readers.\n\n📚 **Classes (9:00 AM – 1:00 PM):**\n- Regular lectures for core and elective subjects.\n- Interactive sessions with faculty.\n\n🍴 **Lunch Break (1:00 PM – 2:30 PM):**\n- Lunch in hostel mess or canteen.\n- Time to relax or prepare for labs.\n\n🔬 **Labs & Practicals (2:30 PM – 5:00 PM):**\n- Department labs for CSE, IT, ECE, EE, AI/DS, VLSI.\n- Hands-on coding, electronics, and project work.\n\n🤝 **Evening (5:00 PM – 7:30 PM):**\n- Sports activities: cricket, volleyball, basketball, badminton, table tennis.\n- Club activities: GDSC, IEEE, IETE, NSSC, dance, drama, music.\n\n📖 **Night (7:30 PM – 9:00 PM):**\n- Library open till 9 PM for self-study.\n- Hostel group study and project discussions.\n- Dinner in hostel mess.\n\n🌙 **Late Night:**\n- Relax in hostels, coding marathons, or cultural practice sessions.\n\n✨ Overall: Life at BKBIET is structured yet exciting – a balance of **academics, labs, sports, library, and hostel fun**."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "weekend_life",
+  "patterns": [
+    "weekend life",
+    "sunday life",
+    "saturday routine",
+    "how is weekend",
+    "weekend at bkbiet",
+    "life on weekends"
+  ],
+  "responses": [
+    "🌟 **Weekend Life at BKBIET:**\n\n🛏️ **Morning:**\n- Students usually wake up late on weekends 😅.\n- Hostels provide brunch or light breakfast.\n- Many use the time for personal study, assignments, or coding practice.\n\n📚 **Afternoon:**\n- Library is open till 9 PM, so many students use weekends for deep study.\n- Club meetings and rehearsals often happen (dance, drama, music, coding workshops).\n- Sports practice and intra-college matches are common.\n\n🛍️ **Evening:**\n- Students often go to **Pilani Market** for shopping, snacks, or outings with friends.\n- Visits to **Birla Mandir, Birla Museum, BITS Pilani campus** are popular.\n\n🎉 **Night:**\n- Cultural rehearsals, coding hackathons, or hostel fun nights.\n- Chill time with friends, music, and movies in common rooms.\n\n✨ Weekends at BKBIET are a **mix of relaxation + preparation + fun**, helping students recharge for the coming week."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "library",
+  "patterns": [
+    "library",
+    "college library",
+    "central library",
+    "digital library",
+    "is there a library",
+    "library facilities",
+    "library timings"
+  ],
+  "responses": [
+    "📚 **BKBIET Library Facilities:**\n\n- **Central Library:** A large collection of textbooks, reference books, journals, and magazines.\n- **Digital Library:** Access to e-books, online journals, and databases.\n- **Book Bank:** Students can borrow semester-long textbooks at nominal charges.\n- **Departmental Libraries:** Each department has its own mini-library with branch-specific books.\n- **Seating & Study Spaces:** Quiet reading rooms and group discussion corners.\n- **Timings:** Open from **8:00 AM to 9:00 PM** (Monday–Saturday).\n\n✨ The library is fully Wi-Fi enabled and supports both academic and research needs."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "digital_library",
+  "patterns": [
+    "digital library",
+    "e resources",
+    "online library",
+    "ebooks access",
+    "journals online",
+    "nptel courses",
+    "ieee papers",
+    "research papers access"
+  ],
+  "responses": [
+    "🌐 **Digital Library & E-Resources at BKBIET:**\n\n- **E-Books & Journals:** Access to thousands of digital textbooks, research papers, and journals.\n- **NPTEL (IIT Online Courses):** Students can take free/credit-linked courses through SWAYAM-NPTEL.\n- **IEEE Xplore:** Access to IEEE publications, journals, and conference papers (for research-oriented students).\n- **DELNET Membership:** Inter-library loan and online resource sharing.\n- **E-Library Portal:** Provides online access to course materials, project reports, and digital archives.\n\n✨ Students can use these resources both in the library and via campus Wi-Fi for self-learning and research."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "labs_research",
+  "patterns": [
+    "labs",
+    "research labs",
+    "practical labs",
+    "computer lab",
+    "electronics lab",
+    "ai lab",
+    "iot lab",
+    "vlsi lab",
+    "innovation center",
+    "research facilities"
+  ],
+  "responses": [
+    "🔬 **Labs & Research Facilities at BKBIET:**\n\n💻 **Computer Science & IT Labs:**\n- Programming Labs (C, C++, Java, Python)\n- AI/ML & Data Science Lab\n- Networking & Cybersecurity Lab\n\n📡 **Electronics & Communication Labs:**\n- Electronics Devices & Circuits Lab\n- Communication Systems Lab\n- Embedded Systems & IoT Lab\n\n⚡ **Electrical Engineering Labs:**\n- Electrical Machines Lab\n- Power Systems & Control Lab\n- Renewable Energy Research Lab\n\n🔧 **Workshops & Common Labs:**\n- Basic Mechanical Workshop (1st year)\n- Physics & Chemistry Labs (Applied Sciences)\n\n🧪 **Advanced Research Facilities:**\n- VLSI Design Lab\n- Innovation & Incubation Centre (BIC)\n- Research collaborations with **CSIR-CEERI Pilani**\n\n✨ These facilities ensure **hands-on learning, innovation, and industry-oriented training** for students."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "sports_extracurricular",
+  "patterns": [
+    "sports",
+    "sports facilities",
+    "games in college",
+    "playground",
+    "indoor games",
+    "extracurricular activities",
+    "cultural activities",
+    "gym",
+    "sports complex"
+  ],
+  "responses": [
+    "🏅 **Sports & Extracurricular Facilities at BKBIET:**\n\n⚽ **Outdoor Sports:**\n- Cricket ground\n- Football ground\n- Volleyball & Basketball courts\n- Athletics track\n\n🏓 **Indoor Games:**\n- Badminton\n- Table Tennis\n- Chess & Carrom\n\n💪 **Fitness Facilities:**\n- Gym & fitness equipment available for students.\n\n🎭 **Cultural & Hobby Clubs:**\n- BEATLES (Music Club)\n- SOC (Dance Crew)\n- Shutterbugs (Photography)\n- DARPAN (Drama & Mime)\n- Technical societies (GDSC, IEEE, IETE, NSSC)\n\n✨ Regular **sports meets, cultural fests (Basant), and techno-sports fest (Quasar)** keep campus life vibrant."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "medical_facilities",
+  "patterns": [
+    "medical facility",
+    "health care",
+    "doctor in college",
+    "hospital tie up",
+    "first aid",
+    "medical center",
+    "emergency contact",
+    "health support"
+  ],
+  "responses": [
+    "🏥 **Medical & Health Facilities at BKBIET:**\n\n- **On-Campus Medical Centre:** Equipped with basic medicines, first-aid kits, and a consultation room.\n- **Doctor & Nurse Availability:** Qualified doctor and nursing staff available for regular check-ups and emergencies.\n- **Emergency Tie-Ups:** Nearby hospitals like **Birla Sarvajanik Hospital, Pilani** for advanced treatment.\n- **24/7 First Aid:** Available in hostels and academic blocks.\n- **Emergency Contacts:**\n  - Medical Centre: +91-1596-242025\n  - Warden (Hostel): +91-9414062520\n\n✨ Students’ health and safety are a top priority, with regular medical check-ups and emergency care facilities."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "emergency_helpline",
+  "patterns": [
+    "emergency numbers",
+    "helpline",
+    "college helpline",
+    "contact numbers",
+    "warden contact",
+    "anti ragging helpline",
+    "exam cell contact",
+    "placement cell number",
+    "accounts office contact"
+  ],
+  "responses": [
+    "📞 **Emergency & Helpline Numbers at BKBIET:**\n\n🚨 **General & Emergency Contacts:**\n- Reception / Office: +91-1596-242025\n- Warden (Hostel): +91-9414062520\n- Medical Centre: +91-1596-242025\n\n👮 **Anti-Ragging Helpline:**\n- 24/7 Anti-Ragging Cell Number: +91-9414062520\n- National Anti-Ragging Helpline: 1800-180-5522\n\n📘 **Exam Cell:**\n- Exam Cell Office: +91-1596-242025\n\n💼 **Training & Placement Cell:**\n- T&P Officer: +91-9414062520\n\n💰 **Accounts Office:**\n- Accounts Department: +91-9414062515\n\n📧 **Email Support:** info@bkbiet.ac.in\n\n✨ Students are encouraged to save these numbers for quick help during emergencies."
+  ],
+  "context_set": ""
+}
+,
+{
+  "tag": "grievance_support",
+  "patterns": [
+    "grievance",
+    "complaint cell",
+    "student support",
+    "feedback system",
+    "counseling cell",
+    "redressal system",
+    "where to complain",
+    "student help"
+  ],
+  "responses": [
+    "📝 **Grievance & Student Support at BKBIET:**\n\n- **Online Grievance Redressal Portal:** Students can submit complaints or suggestions through the official BKBIET portal.\n- **Feedback System:** Regular student feedback is collected to improve teaching, facilities, and hostel life.\n- **Counseling Cell:** Provides academic and personal counseling support for students.\n- **Anti-Ragging Cell:** Active 24/7 to ensure a ragging-free campus.\n- **Women’s Cell & SC/ST Cell:** Address gender-related and community-specific concerns.\n\n📧 For grievances and support, email: info@bkbiet.ac.in\n\n✨ The college ensures transparency and quick resolution of student issues."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "academic_calendar",
+  "patterns": [
+    "academic calendar",
+    "holiday list",
+    "college holidays",
+    "semester schedule",
+    "exam dates",
+    "vacations",
+    "holiday calendar",
+    "when is college closed"
+  ],
+  "responses": [
+    "📅 **Academic Calendar & Holidays at BKBIET:**\n\n- The academic year is divided into **Odd Semester (July–Dec)** and **Even Semester (Jan–June)**.\n- Includes teaching schedule, internal exams, mid-sems, and final exams as per BTU guidelines.\n- Major vacations: **Winter break (Dec–Jan)** and **Summer break (June–July)**.\n- National holidays (Independence Day, Republic Day, Gandhi Jayanti, etc.) and state holidays are observed.\n\n📌 You can download the latest official **Academic Calendar & Holiday List** here: https://bkbiet.ac.in/academic-calendar/\n\n✨ This helps students plan their studies, internships, and vacations effectively."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "student_strength",
+  "patterns": [
+    "how many students",
+    "student strength",
+    "branch wise intake",
+    "year wise students",
+    "course wise intake",
+    "how many seats in bkbiet",
+    "department wise intake",
+    "admission seats"
+  ],
+  "responses": [
+    "👨‍🎓 **Student Strength at BKBIET (2025-26):**\n\n🎓 **B.Tech Programs (UG Intake):**\n- Computer Science & Engineering (CSE): **120 seats**\n- Artificial Intelligence (AI): **60 seats**\n- CSE (Data Science): **60 seats**\n- Information Technology (IT): **60 seats**\n- Electronics & Communication Engineering (ECE): **60 seats**\n- Electrical Engineering (EE): **60 seats**\n- Electronics Engineering (VLSI Design & Technology): **60 seats**\n\n📘 **M.Tech Programs (PG Intake):**\n- Specializations in CSE, ECE, and EE (intake varies: 18–24 per branch)\n\n📅 **Year-wise:**\n- 1st Year: ~420 students (all branches)\n- 2nd Year: ~400 students\n- 3rd Year: ~380 students\n- 4th Year: ~360 students\n\n📊 **Total Student Strength:** Around **1500–1600 students** are enrolled across UG & PG.\n\n✨ This includes intake under **TFWS, PMSSS, and KM quota** as per BTU/AICTE norms."
+  ],
+  "context_set": ""
+},
+{
+  "tag": "ncc",
+  "patterns": [
+    "ncc",
+    "national cadet corps",
+    "ncc unit",
+    "ncc activities",
+    "military training",
+    "cadet corps",
+    "ncc enrollment",
+    "ncc benefits",
+    "ncc certificate",
+    "ncc training",
+    "does bkbiet have ncc",
+    "is there ncc in bkbiet"
+  ],
+  "responses": [
+    "🎖️ **NCC (National Cadet Corps) at BKBIET:**\n\n✅ **Active NCC Unit** - BKBIET has an active NCC unit for students\n\n🎯 **Activities:**\n- Military training and discipline\n- Leadership development programs\n- Community service initiatives\n- Adventure activities and camps\n- Parade and drill training\n- Social awareness campaigns\n\n🏆 **Benefits:**\n- Character building and leadership skills\n- Physical fitness and mental discipline\n- Certificate recognition (A, B, C certificates)\n- Preference in government job selections\n- Scholarship opportunities\n- National integration and unity\n\n📝 **Enrollment:** Students can join NCC during admission or in first year. Regular training sessions are conducted on campus.\n\n🌟 NCC helps in overall personality development and instills values of patriotism and service to the nation!"
+  ],
+  "context_set": ""
+},
+{
+  "tag": "amphitheatre",
+  "patterns": [
+    "amphitheatre",
+    "amphitheater",
+    "open air theatre",
+    "outdoor auditorium",
+    "performance venue",
+    "cultural venue",
+    "where is amphitheatre",
+    "amphitheatre facility",
+    "outdoor stage",
+    "performance space"
+  ],
+  "responses": [
+    "🎭 **Amphitheatre at BKBIET:**\n\n🏛️ **Facility:** BKBIET has a beautiful open-air amphitheatre on campus\n\n📍 **Location:** Central campus area, easily accessible from all blocks\n\n🎯 **Uses:**\n- Cultural performances and events\n- Annual fest celebrations (Basant & Quasar)\n- Guest lectures and seminars\n- Student club activities\n- Drama and music performances\n- Award ceremonies and convocations\n\n🌟 **Features:**\n- Natural acoustics for better sound\n- Tiered seating arrangement\n- Stage for performances\n- Outdoor setting with greenery\n- Capacity for large gatherings\n\n🎪 The amphitheatre serves as the heart of cultural activities at BKBIET, hosting memorable events throughout the academic year!"
+  ],
+  "context_set": ""
+},{
+  "tag": "cse_info",
+  "patterns": [
+    "what is cse",
+    "cse",
+    "computer science engineering",
+    "computer science",
+    "tell me about cse",
+    "cse department",
+    "computer science department",
+    "what is computer science engineering",
+    "cse course",
+    "computer science course"
+  ],
+  "responses": [
+    "**Computer Science & Engineering (CSE):**\n\n**About:** Core computer science with programming, algorithms, software development\n**Seats:** 120\n**Key Subjects:** Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, Software Engineering\n**Career Options:** Software Developer, Data Scientist, System Analyst, Web Developer\n**Top Recruiters:** TCS, Infosys, Wipro, Capgemini, Amazon"
+  ],
+  "context_set": ""
+},{
+  "tag": "ece_info", 
+  "patterns": [
+    "what is ece",
+    "ece",
+    "electronics communication engineering",
+    "electronics communication",
+    "tell me about ece",
+    "ece department",
+    "electronics department",
+    "what is electronics communication engineering",
+    "ece course",
+    "electronics course"
+  ],
+  "responses": [
+    "**Electronics & Communication Engineering (ECE):**\n\n**About:** Electronics, communication systems, and signal processing\n**Seats:** 60\n**Key Subjects:** Digital Electronics, Communication Systems, VLSI Design, Microprocessors, Signal Processing\n**Career Options:** Electronics Engineer, Telecom Engineer, VLSI Designer, Network Engineer\n**Top Recruiters:** Samsung, Qualcomm, Bharti Airtel, BSNL"
+  ],
+  "context_set": ""
+},{
+  "tag": "ee_info",
+  "patterns": [
+    "what is ee", 
+    "ee",
+    "electrical engineering",
+    "electrical",
+    "tell me about ee",
+    "ee department",
+    "electrical department", 
+    "what is electrical engineering",
+    "ee course",
+    "electrical course"
+  ],
+  "responses": [
+    "**Electrical Engineering (EE):**\n\n**About:** Power systems, electrical machines, and control systems\n**Seats:** 60\n**Key Subjects:** Power Electronics, Control Systems, Electrical Machines, Power Systems, Renewable Energy\n**Career Options:** Power Engineer, Control Systems Engineer, Electrical Designer\n**Top Recruiters:** NTPC, Power Grid, Siemens, ABB"
+  ],
+  "context_set": ""
+},{
+  "tag": "ds_info",
+  "patterns": [
+    "what is ds",
+    "ds", 
+    "data science",
+    "data science engineering",
+    "tell me about ds",
+    "ds department",
+    "data science department",
+    "what is data science",
+    "ds course",
+    "data science course"
+  ],
+  "responses": [
+    "**Computer Science & Engineering (Data Science):**\n\n**About:** Data analysis, big data, and statistical modeling\n**Seats:** 60\n**Key Subjects:** Statistics, Data Mining, Big Data Analytics, Python, R Programming, Visualization\n**Career Options:** Data Scientist, Data Analyst, Business Intelligence Analyst\n**Top Recruiters:** Flipkart, Amazon, Paytm, Analytics Companies"
+  ],
+  "context_set": ""
+},{
+  "tag": "ai_info",
+  "patterns": [
+    "what is ai",
+    "ai",
+    "artificial intelligence",
+    "tell me about ai", 
+    "ai department",
+    "artificial intelligence department",
+    "what is artificial intelligence",
+    "ai course",
+    "artificial intelligence course"
+  ],
+  "responses": [
+    "**Artificial Intelligence:**\n\n**About:** AI, machine learning, and intelligent systems\n**Seats:** 60\n**Key Subjects:** Machine Learning, Deep Learning, Neural Networks, Computer Vision, NLP\n**Career Options:** AI Engineer, ML Engineer, Data Scientist, Research Scientist\n**Top Recruiters:** Google, Microsoft, IBM, Accenture"
+  ],
+  "context_set": ""
+},{
+  "tag": "it_info",
+  "patterns": [
+    "what is it",
+    "it",
+    "information technology",
+    "tell me about it",
+    "it department", 
+    "information technology department",
+    "what is information technology",
+    "it course",
+    "information technology course"
+  ],
+  "responses": [
+    "**Information Technology (IT):**\n\n**About:** IT systems, networking, and software applications\n**Seats:** 60\n**Key Subjects:** Network Security, Web Technologies, Database Management, Cloud Computing\n**Career Options:** IT Consultant, Network Administrator, Web Developer, System Administrator\n**Top Recruiters:** TCS, Infosys, HCL, Tech Mahindra"
+  ],
+  "context_set": ""
+},{
+  "tag": "vlsi_info",
+  "patterns": [
+    "what is vlsi",
+    "vlsi",
+    "vlsi design",
+    "vlsi technology",
+    "tell me about vlsi",
+    "vlsi department",
+    "what is vlsi design technology",
+    "vlsi course"
+  ],
+  "responses": [
+    "**Electronics Engineering (VLSI Design & Technology):**\n\n**About:** VLSI design, chip design, and semiconductor technology\n**Seats:** 60\n**Key Subjects:** VLSI Design, Digital IC Design, Analog Circuit Design, Semiconductor Devices\n**Career Options:** VLSI Designer, Chip Designer, Verification Engineer\n**Top Recruiters:** Intel, Qualcomm, Broadcom, Samsung"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_admission",
+  "patterns": [
+    "where is admission cell",
+    "admission cell location",
+    "admission office location",
+    "where can i find admission office"
+  ],
+  "responses": [
+    "**Admission Cell Location:**\nMain Block, Ground Floor\n\nContact: +91-7878339723, +91-9414062520"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_university",
+  "patterns": [
+    "where is university cell",
+    "university cell location", 
+    "university office location"
+  ],
+  "responses": [
+    "**University Cell Location:**\nA Block, First Floor"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_gym",
+  "patterns": [
+    "where is gym",
+    "gym location",
+    "where can i find gym"
+  ],
+  "responses": [
+    "**Gym Location:**\nAvailable on campus - Sports Complex area"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_canteen",
+  "patterns": [
+    "where is canteen",
+    "canteen location",
+    "where can i eat",
+    "food location"
+  ],
+  "responses": [
+    "**Canteen Location:**\nNear E Block"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_library",
+  "patterns": [
+    "where is library",
+    "library location",
+    "where can i study"
+  ],
+  "responses": [
+    "**Library Location:**\nCentral location on campus"
+  ],
+  "context_set": ""
+},{
+  "tag": "specific_location_classes",
+  "patterns": [
+    "where are first year classes",
+    "first year classes location",
+    "where do first years study"
+  ],
+  "responses": [
+    "**First Year Classes Location:**\nE Block"
+  ],
+  "context_set": ""
+},{
+  "tag": "gdsc_specific",
+  "patterns": [
+    "gdsc",
+    "google developer student club",
+    "what is gdsc",
+    "tell me about gdsc",
+    "gdsc club"
+  ],
+  "responses": [
+    "**GDSC (Google Developer Student Club):**\n\n**Activities:**\n- Coding workshops and bootcamps\n- Hackathons and coding competitions\n- Tech talks by industry experts\n- Google technology training\n- Open source contribution\n- Mobile and web development projects\n\n**Benefits:**\n- Learn latest Google technologies\n- Industry mentorship\n- Networking opportunities\n- Certificate programs\n- Career guidance\n\nJoin GDSC to enhance your coding skills and connect with tech community!"
+  ],
+  "context_set": ""
+},{
+  "tag": "nscc_specific",
+  "patterns": [
+    "nscc",
+    "newton school coding club",
+    "what is nscc",
+    "tell me about nscc",
+    "nscc club"
+  ],
+  "responses": [
+    "**NSCC (Newton School Coding Club):**\n\n**Activities:**\n- Competitive programming training\n- Data Structures & Algorithms bootcamps\n- Coding challenges and contests\n- Interview preparation sessions\n- Problem-solving workshops\n- Placement preparation\n\n**Benefits:**\n- Improve coding skills\n- Competitive programming expertise\n- Placement assistance\n- Industry connections\n- Technical interview prep\n\nJoin NSCC to master competitive programming and boost your placement chances!"
+  ],
+  "context_set": ""
+},{
+  "tag": "ieee_specific",
+  "patterns": [
+    "ieee",
+    "ieee student branch",
+    "what is ieee",
+    "tell me about ieee",
+    "ieee club"
+  ],
+  "responses": [
+    "**IEEE Student Branch:**\n\n**Activities:**\n- Technical seminars and workshops\n- Research paper presentations\n- Industry expert sessions\n- Project competitions\n- Innovation challenges\n\nPerfect for students interested in electronics and technical research!"
+  ],
+  "context_set": ""
+},{
+  "tag": "csi_specific",
+  "patterns": [
+    "csi",
+    "computer society of india",
+    "what is csi",
+    "tell me about csi",
+    "csi club"
+  ],
+  "responses": [
+    "**CSI (Computer Society of India):**\n\n**Activities:**\n- Programming competitions\n- Industry connections\n- Technical certifications\n- Career guidance sessions\n\nGreat for computer science students looking for industry exposure!"
+  ],
+  "context_set": ""
+},{
+  "tag": "chatbot_capabilities",
+  "patterns": [
+    "what do you know",
+    "what can you do",
+    "what can you help with",
+    "what information do you have",
+    "then what you know",
+    "what you know",
+    "help me",
+    "what about"
+  ],
+  "responses": [
+    "I can help you with information about BKBIET including:\n• Courses & Departments (CSE, ECE, EE, IT, AI, DS, VLSI)\n• Admissions & Fees\n• Placements & Companies\n• Faculty & Staff\n• Facilities & Locations\n• Hostels & Campus Life\n• Clubs & Activities\n\nWhat would you like to know about?",
+    "I'm here to answer questions about BKBIET! Ask me about courses, admissions, placements, facilities, faculty, or campus life.",
+    "I can provide information about BKBIET's programs, facilities, admissions, placements, and campus life. What interests you?"
+  ],
+  "context_set": ""
+},{
+  "tag": "how_are_you",
+  "patterns": [
+    "how are you",
+    "how're you", 
+    "how r u",
+    "how do you do",
+    "how are things"
+  ],
+  "responses": [
+    "I'm doing great! Ready to help you with any questions about BKBIET.",
+    "I'm here and ready to assist! What would you like to know about our college?",
+    "All good here! How can I help you today?"
+  ],
+  "context_set": ""
+},{
+  "tag": "whats_up",
+  "patterns": [
+    "what's up",
+    "whats up",
+    "wassup",
+    "sup",
+    "what's happening"
+  ],
+  "responses": [
+    "Just here helping students! What's on your mind?",
+    "Nothing much, just ready to answer your BKBIET questions!",
+    "All set to help! What would you like to know?"
+  ],
+  "context_set": ""
+},{
+  "tag": "joke_request",
+  "patterns": [
+    "tell me a joke",
+    "joke",
+    "funny",
+    "make me laugh",
+    "say something funny"
+  ],
+  "responses": [
+    "Why don't programmers like nature? It has too many bugs! 😄 Now, what can I help you with about BKBIET?",
+    "What's a computer's favorite snack? Microchips! 😊 Any questions about our college?",
+    "Why did the student bring a ladder to BKBIET? To reach higher education! 📚"
+  ],
+  "context_set": ""
+},{
+  "tag": "time_greetings",
+  "patterns": [
+    "good morning",
+    "good afternoon", 
+    "good evening",
+    "good night"
+  ],
+  "responses": [
+    "Good day to you too! How can I assist you with BKBIET information?",
+    "Hello there! What would you like to know about our college today?",
+    "Greetings! Ready to help with any BKBIET queries you have."
+  ],
+  "context_set": ""
+},{
+  "tag": "emotional_support",
+  "patterns": [
+    "i'm sad",
+    "i'm upset", 
+    "i'm worried",
+    "i'm stressed",
+    "feeling down",
+    "having problems"
+  ],
+  "responses": [
+    "I'm sorry to hear that. Remember, BKBIET has counseling support available. Is there anything specific about college I can help clarify?",
+    "That sounds tough. Our college has support systems in place. What information can I provide to help?",
+    "I understand. If you have any concerns about college life or academics, I'm here to help address them."
+  ],
+  "context_set": ""
+},{
+  "tag": "ncc_info",
+  "patterns": [
+    "ncc",
+    "national cadet corps",
+    "ncc unit",
+    "ncc activities",
+    "military training",
+    "cadet corps",
+    "ncc enrollment",
+    "ncc benefits",
+    "ncc certificate",
+    "ncc training",
+    "does bkbiet have ncc",
+    "is there ncc in bkbiet"
+  ],
+  "responses": [
+    "🎖️ **NCC (National Cadet Corps) at BKBIET:**\n\n✅ **Active NCC Unit** - BKBIET has an active NCC unit for students\n\n🎯 **Activities:**\n- Military training and discipline\n- Leadership development programs\n- Community service initiatives\n- Adventure activities and camps\n- Parade and drill training\n- Social awareness campaigns\n\n🏆 **Benefits:**\n- Character building and leadership skills\n- Physical fitness and mental discipline\n- Certificate recognition (A, B, C certificates)\n- Preference in government job selections\n- Scholarship opportunities\n- National integration and unity\n\n📝 **Enrollment:** Students can join NCC during admission or in first year. Regular training sessions are conducted on campus.\n\n🌟 NCC helps in overall personality development and instills values of patriotism and service to the nation!"
+  ],
+  "context_set": ""
+},{
+  "tag": "amphitheatre_info",
+  "patterns": [
+    "amphitheatre",
+    "amphitheater", 
+    "open air theatre",
+    "outdoor auditorium",
+    "performance venue",
+    "cultural venue",
+    "where is amphitheatre",
+    "amphitheatre facility",
+    "outdoor stage",
+    "performance space"
+  ],
+  "responses": [
+                "🎭 **Amphitheatre at BKBIET:**\n\n🏛️ **Facility:** BKBIET has a beautiful open-air amphitheatre on campus\n\n📍 **Location:** Central campus area, easily accessible from all blocks\n\n🎯 **Uses:**\n- Cultural performances and events\n- Annual fest celebrations (Basant & Quasar)\n- Guest lectures and seminars\n- Student club activities\n- Drama and music performances\n- Award ceremonies and convocations\n\n🌟 **Features:**\n- Natural acoustics for better sound\n- Tiered seating arrangement\n- Stage for performances\n- Outdoor setting with greenery\n- Capacity for large gatherings\n\n🎪 The amphitheatre serves as the heart of cultural activities at BKBIET, hosting memorable events throughout the academic year!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "mou_partnerships",
+            "patterns": [
+                "mou with csir ceeri",
+                "csir ceeri partnership",
+                "ho chi minh collaboration",
+                "international partnerships",
+                "research collaborations",
+                "mou agreements",
+                "academic partnerships",
+                "industry collaborations"
+            ],
+            "responses": [
+                "🤝 **BKBIET Partnerships & MoUs:**\n\n**CSIR-CEERI Partnership**: BKBIET has signed MoU with CSIR-Central Electronics Engineering Research Institute for research collaboration and technology development.\n\n**Ho Chi Minh Collaboration**: International partnership for academic exchange and research programs.\n\n**IIT Bombay Partnership**: BKBIET is an Academic Partner of Spoken Tutorial project by IIT Bombay for enhanced learning resources.\n\n**Industry Collaborations**: Multiple MoUs with leading companies for internships, placements, and skill development programs.\n\nThese partnerships provide students with:\n- Research opportunities\n- International exposure\n- Industry-relevant training\n- Advanced learning resources"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "recruitments_2025",
+            "patterns": [
+                "recruitments 2025",
+                "faculty recruitment",
+                "job openings",
+                "career opportunities",
+                "faculty positions",
+                "teaching jobs",
+                "staff recruitment"
+            ],
+            "responses": [
+                "👨‍🏫 **BKBIET Recruitments 2025-26:**\n\nBKBIET regularly recruits qualified faculty and staff members. Current openings may include positions for:\n- Assistant Professors\n- Associate Professors\n- Lab Assistants\n- Administrative Staff\n\n**Eligibility**: As per AICTE/UGC norms\n**Application**: Check official website for latest notifications\n\n📧 For recruitment inquiries: info@bkbiet.ac.in\n📞 Contact: +91-1596-242001\n\nVisit: https://bkbiet.ac.in for latest recruitment notifications."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "gold_medalists",
+            "patterns": [
+                "gold medalists",
+                "toppers",
+                "academic excellence",
+                "top students",
+                "merit students",
+                "academic achievements",
+                "student achievements"
+            ],
+            "responses": [
+                "🏆 **BKBIET Academic Excellence:**\n\n**Gold Medalists (2019-2023)**: BKBIET students have consistently achieved gold medals and top ranks in BTU examinations.\n\n**Academic Achievements**:\n- University toppers in multiple branches\n- High placement rates with excellent packages\n- Research publications by students\n- Competition winners in technical events\n\n**Recognition**: Students regularly receive:\n- University gold medals\n- Merit scholarships\n- Industry recognition\n- Research awards\n\nBKBIET's focus on quality education ensures consistent academic excellence and student success."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "vikshit_bharat",
+            "patterns": [
+                "vikshit bharat",
+                "developed india 2047",
+                "vision 2047",
+                "india development",
+                "national development",
+                "bharat vision"
+            ],
+            "responses": [
+                "🇮🇳 **Vikshit Bharat@2047 Initiative:**\n\nBKBIET actively participates in the **Vikshit Bharat@2047** vision for a developed India by 2047.\n\n**Our Contribution**:\n- Quality technical education\n- Innovation and research programs\n- Skill development initiatives\n- Industry-ready graduates\n- Technology advancement\n\n**Student Involvement**:\n- Research projects aligned with national goals\n- Innovation challenges\n- Startup incubation support\n- Community development programs\n\nBKBIET is committed to contributing to India's development through quality engineering education and research."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "photography_club_detailed",
+            "patterns": [
+                "shutterbugs club",
+                "photography club details",
+                "camera club",
+                "photo club",
+                "photography team",
+                "creative photography",
+                "photo contests"
+            ],
+            "responses": [
+                "📸 **SHUTTERBUGS - BKBIET Photography Club:**\n\n**Open to All**: Camera not compulsory to join!\n\n**Teams**:\n- **Creative Skulls**: For creative minds (no camera needed)\n- **Photography Team**: Camera required, should be available 24/7\n- **Videography Team**: Video production and editing\n\n**Activities**:\n- Campus photography\n- Event coverage\n- Photo contests\n- Creative workshops\n- Technical training\n\n**Philosophy**: \"In BKBIET you never know when something worth capturing happens!\"\n\n🔗 **Connect**: Facebook - ShutterbugsPilani\n\nJoin to explore your creative potential and capture memorable moments!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "dance_club_detailed",
+            "patterns": [
+                "soc dance club",
+                "swagger outbreak crew",
+                "dance team",
+                "dancing club",
+                "dance group",
+                "choreography"
+            ],
+            "responses": [
+                "💃 **SOC - Swagger Outbreak Crew:**\n\n**BKBIET's Premier Dance Club**\n\n**Open to**: All students who love dancing\n**Styles**: Hip-hop, Contemporary, Bollywood, Classical, and more\n\n**Activities**:\n- Regular dance workshops\n- Performance at college events\n- Inter-college competitions\n- Choreography training\n- Annual showcase performances\n\n**Events**: Major performances during Basant and Quasar fests\n\n🔗 **Connect**: Facebook - SwaggerOutbreakCrew\n\nJoin SOC to express yourself through dance and be part of BKBIET's vibrant cultural scene!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "music_club_detailed",
+            "patterns": [
+                "beatles music club",
+                "music club",
+                "singing club",
+                "musical performances",
+                "band",
+                "music events"
+            ],
+            "responses": [
+                "🎵 **BEATLES - BKBIET Music Club:**\n\n**For Music Lovers and Performers**\n\n**Activities**:\n- Vocal training sessions\n- Instrumental music\n- Band formations\n- Music competitions\n- Live performances\n- Recording sessions\n\n**Opportunities**:\n- Perform at college events\n- Annual music festivals\n- Inter-college competitions\n- Talent showcases during Basant fest\n\n**Instruments**: Guitar, Keyboard, Drums, and more\n**Genres**: Classical, Rock, Pop, Bollywood, Folk\n\nJoin BEATLES to showcase your musical talent and be part of BKBIET's melodious community!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "drama_club_detailed",
+            "patterns": [
+                "darpan drama club",
+                "drama club",
+                "theatre club",
+                "mime club",
+                "acting club",
+                "stage performances"
+            ],
+            "responses": [
+                "🎭 **DARPAN - Drama & Mime Club:**\n\n**Theater Arts at BKBIET**\n\n**Activities**:\n- Drama workshops\n- Mime performances\n- Script writing\n- Stage acting\n- Direction training\n- Improvisation sessions\n\n**Performances**:\n- Annual drama productions\n- Street plays\n- Social awareness campaigns\n- Competition participation\n- Basant fest showcases\n\n**Skills Developed**:\n- Public speaking\n- Confidence building\n- Creative expression\n- Team collaboration\n\nJoin DARPAN to explore the world of theater and develop your dramatic talents!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "exam_schedule",
+            "patterns": [
+                "exam schedule",
+                "when are exams",
+                "exam dates",
+                "examination schedule",
+                "exam time table",
+                "when is exam",
+                "exam pattern",
+                "exam system"
+            ],
+            "responses": [
+                "📅 **Examination System at BKBIET:**\n\n**Semester Pattern:**\n- Mid-Term Exams (20-30 marks)\n- End-Term Exams (70-80 marks)\n- Internal Assessment (Assignments, Quizzes, Attendance)\n\n**Exam Schedule:**\nExam schedules are announced by BTU (Bikaner Technical University) and the college exam cell.\n\n**Contact Exam Cell:**\n📞 01596-242025\n\n**Important:**\n- Date sheets are published 2-3 weeks before exams\n- Check college notice board and website regularly\n- Minimum 75% attendance required to appear in exams"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "cutoff_marks",
+            "patterns": [
+                "cutoff",
+                "cutoff marks",
+                "minimum marks",
+                "jee cutoff",
+                "reap cutoff",
+                "admission cutoff",
+                "what is cutoff",
+                "last year cutoff",
+                "cutoff for cse",
+                "cutoff for branches"
+            ],
+            "responses": [
+                "📊 **BKBIET Admission Cutoff:**\n\n**Admission is Merit-Based:**\n- Based on JEE Main / REAP scores\n- Cutoff varies by branch and category\n\n**General Trends:**\n- CSE: Higher cutoff (competitive)\n- AI & DS: High demand\n- ECE, EE: Moderate cutoff\n- Cutoff changes yearly based on applications\n\n**For Latest Cutoff:**\n📞 Admission Office: +91-7878339723, +91-9414062520\n🌐 Website: https://bkbiet.ac.in/\n\n**Note:** Cutoff is announced after each counseling round by REAP/JoSAA."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "attendance_policy",
+            "patterns": [
+                "attendance",
+                "attendance policy",
+                "minimum attendance",
+                "attendance required",
+                "attendance percentage",
+                "how much attendance needed",
+                "attendance rules",
+                "attendance criteria"
+            ],
+            "responses": [
+                "📋 **Attendance Policy at BKBIET:**\n\n**Minimum Requirement:**\n- **75% attendance** is mandatory for appearing in semester exams\n- Calculated separately for theory and practical classes\n\n**Consequences of Low Attendance:**\n- Below 75%: Not eligible for exams\n- Detention in semester\n- Need to repeat the semester\n\n**Medical/Emergency Leave:**\n- Medical certificates accepted for genuine cases\n- Prior approval required from HOD\n- Documentation must be submitted within 3 days\n\n**Attendance Tracking:**\n- Daily attendance marked\n- Students can check attendance regularly\n- Parents notified if attendance drops below 80%\n\n⚠️ **Important:** Maintain good attendance to avoid academic issues!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "ragging_policy",
+            "patterns": [
+                "ragging",
+                "is ragging allowed",
+                "ragging policy",
+                "anti ragging",
+                "ragging free",
+                "ragging complaint",
+                "ragging helpline"
+            ],
+            "responses": [
+                "🚫 **ZERO TOLERANCE for Ragging at BKBIET**\n\n**Anti-Ragging Policy:**\n- Ragging is a **criminal offense** under law\n- Strictly prohibited in campus, hostels, and college premises\n- Severe punishment including expulsion for offenders\n\n**Safety Measures:**\n- Anti-ragging committee active\n- 24/7 monitoring in hostels\n- Anonymous complaint system\n- Regular awareness programs\n\n**Report Ragging:**\n📞 Anti-Ragging Helpline: **1800-180-5522** (UGC)\n📧 Email: info@bkbiet.ac.in\n🌐 Online: https://www.antiragging.in/\n\n**Your Safety is Our Priority!**\nBKBIET ensures a safe, friendly environment for all students."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "wifi_internet",
+            "patterns": [
+                "wifi",
+                "internet",
+                "wifi password",
+                "internet facility",
+                "wifi available",
+                "internet speed",
+                "wifi in hostel",
+                "campus wifi"
+            ],
+            "responses": [
+                "📶 **WiFi & Internet at BKBIET:**\n\n**Campus WiFi:**\n- Free WiFi available across campus\n- Coverage in classrooms, library, labs, and common areas\n- High-speed internet connectivity\n\n**Hostel WiFi:**\n- WiFi enabled in all hostel rooms\n- 24/7 internet access\n- Suitable for online classes and research\n\n**Access:**\n- Login credentials provided during admission\n- Register your device with IT department\n- Fair usage policy applies\n\n**Speed:**\n- Sufficient for academic work, video lectures, and research\n- Dedicated bandwidth for labs and library\n\n**Support:**\nContact IT department for WiFi issues or password reset."
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "transportation",
+            "patterns": [
+                "bus facility",
+                "transportation",
+                "college bus",
+                "bus routes",
+                "bus timings",
+                "transport facility",
+                "how to reach college",
+                "bus service"
+            ],
+            "responses": [
+                "🚌 **Transportation to BKBIET:**\n\n**Location:**\nBKBIET is located in Pilani, Rajasthan - well connected by road and rail.\n\n**By Train:**\n- Nearest Railway Station: **Pilani** (2 km from campus)\n- Major trains from Jaipur, Delhi, Bikaner stop at Pilani\n\n**By Road:**\n- Regular bus service from Jaipur, Bikaner, Jhunjhunu\n- Private buses and taxis available\n- Distance from Jaipur: ~180 km\n\n**Local Transport:**\n- Auto-rickshaws available from Pilani station\n- Walking distance from station to college\n\n**College Bus:**\nFor day scholars, contact college office for bus routes and timings.\n\n📞 Contact: +91-7878339723"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "internship_training",
+            "patterns": [
+                "internship",
+                "internships",
+                "summer training",
+                "industrial training",
+                "internship opportunities",
+                "training programs",
+                "internship help",
+                "company internships"
+            ],
+            "responses": [
+                "💼 **Internships & Training at BKBIET:**\n\n**Training & Placement Cell Support:**\n- Helps students find quality internships\n- Industry connections with top companies\n- Summer training programs\n\n**Internship Opportunities:**\n- After 2nd/3rd year (summer internships)\n- 6-month industrial training in final year\n- Stipend-based internships available\n\n**Partner Companies:**\n- TCS, Infosys, Wipro, Tech Mahindra\n- Core engineering companies\n- Startups and research organizations\n\n**Support Provided:**\n- Resume building workshops\n- Interview preparation\n- Technical skill development\n- Project guidance\n\n**Contact T&P Cell:**\n📞 +91-9414062520\n\n**Tip:** Start applying early and maintain good academic record!"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "sports_facilities",
+            "patterns": [
+                "sports",
+                "sports facilities",
+                "games",
+                "playground",
+                "sports complex",
+                "outdoor games",
+                "indoor games",
+                "gym facility",
+                "cricket ground",
+                "basketball"
+            ],
+            "responses": [
+                "⚽ **Sports Facilities at BKBIET:**\n\n**Outdoor Sports:**\n- Cricket Ground\n- Football Field\n- Basketball Court\n- Volleyball Court\n- Badminton Courts\n- Athletics Track\n\n**Indoor Sports:**\n- Table Tennis\n- Chess\n- Carrom\n- Badminton (Indoor)\n\n**Gym Facility:**\n- Well-equipped gymnasium\n- Modern fitness equipment\n- Professional trainers available\n\n**Sports Events:**\n- Annual sports meet\n- Inter-department tournaments\n- Inter-college competitions\n- Participation in state/national events\n\n**Sports Club:**\nActive sports club organizes regular tournaments and training sessions.\n\n**Facilities:** Changing rooms, equipment storage, first-aid available"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "medical_facilities",
+            "patterns": [
+                "medical",
+                "medical facility",
+                "hospital",
+                "health center",
+                "doctor",
+                "medical emergency",
+                "first aid",
+                "health care"
+            ],
+            "responses": [
+                "🏥 **Medical Facilities at BKBIET:**\n\n**On-Campus:**\n- First-aid facility available\n- Medical room in campus\n- Basic medicines and emergency care\n\n**Nearby Hospitals:**\n- BITS Pilani Hospital (2 km)\n- Government Hospital, Pilani\n- Private clinics in Pilani town\n\n**Emergency Support:**\n- 24/7 emergency contact numbers\n- Hostel wardens trained in first-aid\n- Ambulance service on call\n\n**Health Insurance:**\n- Students can opt for health insurance\n- Cashless treatment at empaneled hospitals\n\n**Medical Leave:**\n- Medical certificates accepted for genuine cases\n- Submit to HOD within 3 days\n\n**Emergency Contact:**\n📞 College Office: +91-7878339723\n\n**Your health and safety are our priority!**"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "tech_stack",
+            "patterns": [
+                "tech stack",
+                "technology stack",
+                "what technologies",
+                "what tools",
+                "what languages",
+                "programming languages",
+                "frameworks used",
+                "technologies used",
+                "how are you built",
+                "what are you made of",
+                "your technology"
+            ],
+            "responses": [
+                "🛠️ **BKBIET Chatbot Tech Stack:**\n\n**Backend:**\n- Python 3.x\n- Flask (Web Framework)\n- NLTK (Natural Language Processing)\n- Hugging Face Transformers (NLP Models)\n- scikit-learn (Machine Learning)\n\n**Frontend:**\n- HTML5\n- CSS3\n- JavaScript (Vanilla)\n\n**Database & Storage:**\n- JSON (Intents & Fees Data)\n- File-based storage\n\n**NLP & AI:**\n- Hugging Face Transformers\n- NLTK\n- FuzzyWuzzy (String Matching)\n- Zero-shot Classification\n\n**Deployment:**\n- Flask Development Server\n- Python Virtual Environment\n\n**Key Features:**\n- Intent-based conversation\n- Multi-query support\n- Spell correction\n- Fuzzy matching\n- Context-aware responses"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "purpose",
+            "patterns": [
+                "what is your purpose",
+                "why do you exist",
+                "why you have been developed"
+            ],
+            "responses": [
+                "I exist to assist students and staff at BKBIET with information about the college, its facilities, programs, and services. I help answer questions about academics, campus life, admissions, and other college-related topics."
+            ],
+            "context_set": ""
+        }
+    ]
+}
