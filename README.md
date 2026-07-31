@@ -112,7 +112,7 @@ This is a **production-ready chatbot application** built with **Python Flask**, 
 
 ```
 gamma/
-├── app.py                 # Main Flask application
+├── app.py                 # Main Flask_application
 ├── chatbot_engine.py      # NLP chatbot engine
 ├── train_model.py         # ML training pipeline
 ├── run_training.py        # Quick training script
